@@ -66,7 +66,7 @@ Splintered stone benches and heaps of rubble from a partially collapsed ceiling 
 - Corpses come alive and attack 1 round after the party enters.
 ## Enemies
 - 2 [[Ogre Zombie]]
-- 6 [[Zombie]]
+- 4 [[Zombie Duergar]]
 # W5 Assayer's Office
 ```
 This chamber was once an office or storeroom. A large stone counter bisects the room, set with three dusty balance scales made of iron. Cubbyholes carved into the north wall are stuffed with crumbling paper scraps. Several long-dead corpses sprawl across the floor.
@@ -180,7 +180,12 @@ Behind the brazier of green flames floats a spherical creature measuring roughly
 - Guarded by a spectator that speaks common.
 - The wraith in W15 wants to eliminate the spectator, but so far, the creature has easily handled the assaults of Mormesk's zombies and ghouls while seeing nothing strange about Undead roaming the mine. With a successful **DC15 Deception** check, a character can convince the spectator that one or more party members are wizards or dwarves who work for the owners of Wave Echo Cave, sent to terminate the spectator's employment (thereby releasing it from its obligations). If the deception succeeds, the spectator disappears and returns to its home dimension.
 ## Brazier of Green Flame
-- **DC15 Arcana** to identify it as the source of magic in this cave.
+- **DC15 Arcana** to identify it as the source of magic in this cave. Gundren or any other qualified dwarven blacksmith can use this forge to upgrade the parties tools.
+## Northern Room
+
+## Treasure
+- [[Lightbringer]]
+- [[Dragonguard]]
 ## Enemies
 - [[Spectator]]
 # W16 Booming Cavern

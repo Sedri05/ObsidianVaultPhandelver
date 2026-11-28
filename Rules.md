@@ -36,6 +36,11 @@ Supreme Healing  | 60     | 10d4 + 20
 - You do not need spell components unless mentioned otherwise. 
 - Exceptions are: Revivify, Raise Dead, Resurrection, True Resurrection, ... 
 - Any spell may be added at any time.
+## 11. Shields
+- When a creature you can see attacks a target other than you that is within 5 feet of you and you are wielding a shield, you can use your reaction to impose disadvantage on the attack roll.
+- When a creature you can see hits you with an attack while you are wielding a shield, you can use your Reaction to double the shield's bonus to your Armor Class against that attack, potentially causing it to miss.
+## 12. Temporary Hit Points
+- While concentrating on a spell, if damage reduces only your Temporary Hit Points without reducing your current Hit Points, you do not need to make a Constitution saving throw to maintain concentration.
 
 
 
