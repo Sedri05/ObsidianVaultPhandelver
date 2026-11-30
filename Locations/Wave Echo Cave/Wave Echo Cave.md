@@ -86,6 +86,7 @@ Old stone bunks in orderly rows line the walls of this chamber, and a corroded i
 - Ghouls inside immediately attack when they spot a character.
 ## Enemies
 - 3 [[Ghoul]]
+- 1 [[Ghast]]
 # W7 Ruined Storeroom
 ```
 The eastern wall of this chamber has collapsed into a mass of rubble. To the north, a door stands ajar, leading to a good-sized storeroom. Dusty kegs and tuns are tucked neatly against the walls, all of them split open from age.
@@ -110,7 +111,8 @@ Steep escarpments divide this large cavern into three sections: high ledges at e
 ## Development
 - Ghouls spot light & sound and hide but attack when characters get close enough. **DC14 Perception** to avoid being surprised or spot them.
 ## Enemies
-- 5 [[Ghoul]]
+- 4 [[Ghoul]]
+- 2 [[Ghast]]
 # W10 Dark Pool
 ```
 A still pool fills much of this cavern. The water is dark, revealing little of what might lie within. The shore of the pool consists of a thin layer of broken shells from strange, pale mussels. A fishy odor hangs in the air.
