@@ -168,7 +168,14 @@ The cavern is divided by an escarpment, into which a flight of stairs has been c
 Dust, ash, walls blackened by fire, and heaps of debris beneath the sagging ceiling show that this room was damaged by a destructive blast. The furnishings—tables, chairs, bookshelves, beds—are charred or splintered. A scorched iron chest stands near the foot of one of the beds. The adjacent closet on the south wall is full of rubble.
 ```
 ## Features
+- Guesthouse for visiting wizards working in the Forge of spells.
+- Human sized furniture.
 - Door is stuck, requiring **DC15 Athletics** to open.
+## Development
+- Mormkesh wants the spectator gone.
+## Treasure
+- 320gp
+- Scroll of 
 ## Enemies
 - [[Mormkesh the Wraith]]
 # W15 Forge of Spells
@@ -187,7 +194,7 @@ Behind the brazier of green flames floats a spherical creature measuring roughly
 
 ## Treasure
 - [[Lightbringer]]
-- [[Dragonguard]]
+- [[Dragonguard]] or Medium Adamantine Armor +1
 ## Enemies
 - [[Spectator]]
 # W16 Booming Cavern
@@ -199,7 +206,7 @@ A narrow ledge overlooks a large cavern that houses a surging, seething body of 
 - 20ft. deep water, rises on a cycle of 1 minute, rising10ft.
 - Warmer then expected
 ## Development
-- Octopus attacks if prolonged light.
+- Octopus attacks if in prolonged light.
 ## Enemies
 - [[Giant Octopus]]]
 # W17 Old Streambed

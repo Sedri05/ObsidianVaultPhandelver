@@ -18,7 +18,7 @@ stats:
   - 14
   - 15
 damage_vulnerabilities: ""
-damage_resistances: acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered
+damage_resistances: acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing
 damage_immunities: necrotic, poison
 condition_immunities: charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained
 senses: darkvision 60 ft., passive Perception 12

@@ -1,4 +1,4 @@
-
+1
 ```statblock
 name: Giant Octopus
 source: 5e SRD
