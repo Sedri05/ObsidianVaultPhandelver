@@ -194,6 +194,14 @@ Behind the brazier of green flames floats a spherical creature measuring roughly
 ```
 A narrow ledge overlooks a large cavern that houses a surging, seething body of water. The rhythmic booming heard throughout the mines is louder here. At regular intervals, a fresh surge of water funnels into this chamber and slams against the wall just below the ledge. The echo suggests that this cave might be one arm of a much larger cavern to the northeast.
 ```
+## Features
+- 15ft. ledge.
+- 20ft. deep water, rises on a cycle of 1 minute, rising10ft.
+- Warmer then expected
+## Development
+- Octopus attacks if prolonged light.
+## Enemies
+- [[Giant Octopus]]]
 # W17 Old Streambed
 ```
 This passageway is barely four feet high and is obstructed by rounded boulders and pebbles. It looks as though it might have been a streambed, though no water flows here now.
