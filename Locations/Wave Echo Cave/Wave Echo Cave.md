@@ -208,7 +208,7 @@ A narrow ledge overlooks a large cavern that houses a surging, seething body of 
 ## Development
 - Octopus attacks if in prolonged light.
 ## Enemies
-- [[Giant Octopus]]]
+- [[Giant Octopus]]
 # W17 Old Streambed
 ```
 This passageway is barely four feet high and is obstructed by rounded boulders and pebbles. It looks as though it might have been a streambed, though no water flows here now.
@@ -217,6 +217,9 @@ This passageway is barely four feet high and is obstructed by rounded boulders a
 ```
 A wide rift fills the eastern half of this cavern. A stream pours from the west wall before tumbling into the rift and flowing to the north. Secured to iron stakes along on the western edge of the rift are several ropes leading to the chasm floor. A drow supervisor barks orders at two bugbears sifting through rubble while two other bugbears stand guard.
 ```
+## Enemies
+- [[Doppelganger]]
+- 4 [[Bugbear]]
 # W19 Temple of Dumathoin
 ```
 Six cracked and splintered marble pillars line the walls of this hall. A nine-foot-tall statue of a dwarf seated on a throne, a mighty stone warhammer across his lap, occupies the north end. Large emeralds gleam in his eyes.
