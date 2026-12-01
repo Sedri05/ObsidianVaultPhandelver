@@ -1,0 +1,2 @@
+  - name: "Heal"  
+    desc: "The _ raises its hands, causing a green glowing aura around them as if concentrating on a spell. If at the beginning of its next turn its concentration has not been broken, the _ heals for 1 (2d10+10) Hit Points."

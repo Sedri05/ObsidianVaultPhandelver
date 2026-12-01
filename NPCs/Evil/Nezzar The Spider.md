@@ -92,12 +92,14 @@ actions:
     desc: "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) magical slashing damage, or 8 (1d10 + 3) magical slashing damage if used with two hands."
   - name: Longbow
     desc: "Ranged Weapon Attack: +6 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) poison damage."
-mythic_description: "Nezzar can forgo one of its attacks to initiate a battlefield action. A battlefield action takes one or more turns to resolve."
+mythic_description: "Nezzar can forgo one of its attacks to initiate a battlefield action. A battlefield action takes one or more turns to resolve. If a battlefield action resolves on its turn, it can't use that battlefield action again untill its next turn."
 mythic_actions:
   - name: "Summon"
     desc: "Nezzar raises its hands, creating a 2 summoning circles at 2 unoccupied points it can see within 60 feet of itself. At the beginning of its next turn, one [[Giant Spider|giant spider]] appears in each circle if the space is unoccupied."
   - name: "Cleave"  
-    desc: "Nezzar winds up his sword. At the beginning of its next turn, Nezzar unleash a sweeping strike targeting all spaces 10ft. in front of it. Each creature in that area must make a DC14 Dexterity saving throw, taking 1 (3d10) magical slashing damage on a failed save, or half as much damage on a successful one."
+    desc: "Nezzar winds up his sword. Until the beginning of its next turn, whenever a creature deals damage to it, Nezzar turns to face that creature if it is withing 10ft. of him. At the beginning of its next turn, Nezzar unleash a sweeping strike targeting all spaces 10ft. in front of it. Each creature in that area must make a DC14 Dexterity saving throw, taking 1 (3d10) magical slashing damage on a failed save, or half as much damage on a successful one."
   - name: "Eruption"  
     desc: "Nezzar slams the ground, causing the earth to tremble beneath a point it can see within 60 feet of itself. At the beginning of its next turn, the ground erupts with webbing in a 10-foot-radius, 20-foot-high cylinder centered on that point. Each creature in that area must make a DC14 Dexterity saving throw, taking 1 (2d10) bludgeoning damage on a failed save and becoming restrained, or half as much damage on a successful one. The area becomes difficult terrain for 1 minute."
+  - name: "Heal"  
+    desc: "Nezzar raises its hands, causing a green glowing aura around them as if concentrating on a spell. If at the beginning of its next turn its concentration has not been broken, Nezzar heals for 1 (2d10+10) Hit Points."
 ```

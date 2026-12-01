@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Locations/Wave Echo Cave/Wave Echo Cave.md",
+                "file": "Misc/Long Rest Checklist.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wave Echo Cave"
+              "title": "Long Rest Checklist"
             }
           },
           {
@@ -93,8 +93,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -241,14 +240,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7a1bcad46d57e130",
+  "active": "bf2eefbf1c9bceab",
   "lastOpenFiles": [
+    "Welcome.md",
+    "Rules.md",
+    "NPCs/Evil/Nezzar The Spider.md",
+    "Templates/Battlefield Action Cleave.md",
+    "Templates/Battlefield Action Erruption.md",
+    "Templates/Battlefield Action Heal.md",
+    "Templates/Battlefield Action Ray.md",
+    "Templates/Untitled.md",
+    "Locations/Wave Echo Cave/Wave Echo Cave.md",
     "Items/Not Given/Spider Staff.md",
     "Items/Given/Gambler's Warhammer.md",
     "Items/Given/Iron Guard Greatsword.md",
     "Items/Given/Shortsword of First Blood.md",
-    "Locations/Wave Echo Cave/Wave Echo Cave.md",
-    "NPCs/Evil/Nezzar The Spider.md",
     "Monsters/Beasts/Giant Spider.md",
     "NPCs/Neutral/Verdant Protector.md",
     "Monsters/Plants/Violet Fungus.md",
@@ -265,14 +271,7 @@
     "Monsters/Humanoids/Goblins/Bugbear Chief.md",
     "Images/Pasted image 20261201040714.png",
     "NPCs/Neutral/Fog Eye.md",
-    "Items/Not Given/Dragonguard.md",
-    "Items/Adamantine Breastplate.md",
-    "Monsters/Undeads/Ghoul.md",
-    "Monsters/Undeads/Ghast.md",
-    "Conditions/Numbed.md",
-    "Monsters/Undeads/Flameskull.md",
     "Conditions",
-    "Monsters/Undeads/Zombies/Zombie Duergar.md",
     "Images/Pasted image 20260906145222.png",
     "Images/Pasted image 20260906152246.png",
     "Images/Pasted image 20260907002950.png",
