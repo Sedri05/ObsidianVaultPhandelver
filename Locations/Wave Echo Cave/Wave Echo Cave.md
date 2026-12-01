@@ -3,15 +3,15 @@
 # Wandering Monsters
 If characters stay in one area too long roll `dice: 1d20`, on 17-20 a random encounter happens.
 
-| `dice: 1d12` | Monsters              |
-| ------------ | --------------------- |
-| 1-3          | `dice: 2d4` Stirges   |
-| 4-5          | `dice: 1d4` Gouls     |
-| 6            | `dice: 1d4` Gricks    |
-| 7-8          | `dice: 1d4` Bugbears  |
-| 9            | `dice: 1d6` Skeletons |
-| 10           | `dice: 1d6` Zombies   |
-| 11-12        | 1 Ochre Jelly         |
+| `dice: 1d12` | Monsters                                                   |
+| ------------ | ---------------------------------------------------------- |
+| 1-3          | `dice: 2d4` [[Stirge]]                                     |
+| 4-5          | `dice: 1d4` [[Ghoul]], `dice: 1d2-1` [[Ghast]]             |
+| 6            | `dice: 1d4` [[Grick]]                                      |
+| 7-8          | `dice: 1d4` [[Bugbear]], `dice: 1d2-1` [[Bugbear Chief]]   |
+| 9            | `dice: 1d4` [[Zombie Duergar]], 1 [[Zombie Duergar Brute]] |
+| 10           | `dice: 1d6` [[Zombie Duergar]]                             |
+| 11-12        | `dice: 1d2` [[Ochre Jelly]]                                |
 # General Features
 - Cold, damp and drafty.
 - A noticeable breeze blows from W1 to W16.
@@ -21,7 +21,6 @@ If characters stay in one area too long roll `dice: 1d20`, on 17-20 a random enc
 - Natural cavern ceilings are 30ft high.
 ## Walls
 - Rough stone walls in the tunnels & natural caverns.
-- 
 ## Doors
 - Doors are 6ft by 4ft stone slabs with iron hinges.
 ## Light
@@ -175,7 +174,7 @@ Dust, ash, walls blackened by fire, and heaps of debris beneath the sagging ceil
 - Mormkesh wants the spectator gone.
 ## Treasure
 - 320gp
-- Scroll of 
+- Scroll of [Haste](https://dnd5e.wikidot.com/spell:haste)
 ## Enemies
 - [[Mormkesh the Wraith]]
 # W15 Forge of Spells
@@ -230,6 +229,9 @@ If the room's occupants are not aware of the characters as they enter, add the f
 ```
 Two bugbears stand by the table, flanking a drow dressed in black leather armor and robes. The drow clutches a black staff with a carved spider at the top and frowns when he sees you. "It seems that I must deal with you myself. A pity it must end this way."
 ```
+
+## Enemies
+- [[Nezzar The Spider]]
 # W20 Priests' Quarters
 ```
 Dusty draperies of red and gold adorn the walls of this room, which also contains a bed and brazier. A badly disheveled dwarf lies bound and unconscious on the cold stone floor.
