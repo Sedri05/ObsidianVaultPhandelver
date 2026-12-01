@@ -229,10 +229,27 @@ If the room's occupants are not aware of the characters as they enter, add the f
 ```
 Two bugbears stand by the table, flanking a drow dressed in black leather armor and robes. The drow clutches a black staff with a carved spider at the top and frowns when he sees you. "It seems that I must deal with you myself. A pity it must end this way."
 ```
+## Features
+- The statue in the room depicts Dumathoin, the dwarven god of mining. Any character proficient in the Religion skill recognizes the depiction. The statue is beautifully carved, and its emerald eyes appear to be worth 5,000gp each.
+	- A character can climb the statue and pry loose a gem with a DC 10 Strength check. If either gem is removed, the character must succeed on a DC 12 Dexterity saving throw or the six pillars that line the walls crumble, triggering a ceiling collapse. Every creature in the room must make a DC 15 Dexterity saving throw. A creature takes 11 (2d10) bludgeoning damage from falling rubble on a failed save, or half as much on a successful one. Any creature still in the room 1 round later is buried and killed as the chamber fills with stone, at which point the area becomes impassible.
+- The table is strewn with notes and maps showing Nezzar's efforts at exploring the mine so far. There is also a sack of treasure amid the papers
+## Development
+- Goes invisible if warned.
+## Roleplaying Nezzar
+Even though he intends to kill the characters, Nezzar can't resist being curious about them. Given the chance, he quizzes the characters at length regarding their identities, allegiances, interests, and goals, filing it all in his memory in the hope that someday he will find a use for what he learns.
 
+Nezzar admits to being the Spider, and to using the Cragmaw goblins and the Redbrands to ensure that Wave Echo Cave remains his secret. He'll say or do anything to put the characters off guard, including promising to surrender or proposing cooperation against the monsters impeding his progress toward reaching the Forge of Spells. However, he betrays the characters as soon as he can.
+## Treasure
+- 197gp
+- Dwarven ale mug made of hammered electrum | 80gp
+- Greater Healing Potion
+- Key to door W20
+- [[Spider Staff]]
 ## Enemies
 - [[Nezzar The Spider]]
 # W20 Priests' Quarters
 ```
 Dusty draperies of red and gold adorn the walls of this room, which also contains a bed and brazier. A badly disheveled dwarf lies bound and unconscious on the cold stone floor.
 ```
+## Features
+- Locked door, **DC15 Theive's tools**

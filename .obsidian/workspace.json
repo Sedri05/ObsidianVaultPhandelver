@@ -69,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "lightbringer",
+                "query": "healing potion",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -93,7 +93,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -240,12 +241,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf2eefbf1c9bceab",
+  "active": "7a1bcad46d57e130",
   "lastOpenFiles": [
+    "Items/Not Given/Spider Staff.md",
+    "Items/Given/Gambler's Warhammer.md",
+    "Items/Given/Iron Guard Greatsword.md",
+    "Items/Given/Shortsword of First Blood.md",
+    "Locations/Wave Echo Cave/Wave Echo Cave.md",
     "NPCs/Evil/Nezzar The Spider.md",
     "Monsters/Beasts/Giant Spider.md",
     "NPCs/Neutral/Verdant Protector.md",
-    "Locations/Wave Echo Cave/Wave Echo Cave.md",
     "Monsters/Plants/Violet Fungus.md",
     "Monsters/Monstrosities/Doppelganger.md",
     "Items/Given/Ring of Stored Life.md",
@@ -268,8 +273,6 @@
     "Monsters/Undeads/Flameskull.md",
     "Conditions",
     "Monsters/Undeads/Zombies/Zombie Duergar.md",
-    "Monsters/Undeads/Zombies/Ogre Zombie.md",
-    "Items/Given/Boots of Elvenkind.md",
     "Images/Pasted image 20260906145222.png",
     "Images/Pasted image 20260906152246.png",
     "Images/Pasted image 20260907002950.png",
@@ -277,8 +280,6 @@
     "Images/Pasted image 20261026035814.png",
     "Images/Pasted image 20261105163718.png",
     "Images/Pasted image 20261128230052.png",
-    "Misc/Improved Paladin.md",
-    "Misc/Improved Barbarian.md",
     "NPCs/Evil/Untitled",
     "Social Encounters",
     "Items/Consumable",
