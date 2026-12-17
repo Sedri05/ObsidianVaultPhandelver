@@ -7,12 +7,12 @@
 **Location:** [[Stonehill Inn]]
 **Personality:**
 **About:**
-- Brags about her sister, [[Gwyn]], who is a scholar in the city of [[Neverwinter]].
+- Brags about her sister, [[Gwyn Oresong]], who is a scholar in the city of [[Neverwinter]].
 
 ### Acquaintances
 - [[Toblen Stonehill]] | Husband
 - [[Pip]] | Child
-- [[Gwyn]] | Sister
+- [[Gwyn Oresong]] | Sister
 # Information
 
 # Goals

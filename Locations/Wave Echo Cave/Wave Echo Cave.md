@@ -231,7 +231,7 @@ Two bugbears stand by the table, flanking a drow dressed in black leather armor 
 ```
 ## Features
 - The statue in the room depicts Dumathoin, the dwarven god of mining. Any character proficient in the Religion skill recognizes the depiction. The statue is beautifully carved, and its emerald eyes appear to be worth 5,000gp each.
-	- A character can climb the statue and pry loose a gem with a DC 10 Strength check. If either gem is removed, the character must succeed on a DC 12 Dexterity saving throw or the six pillars that line the walls crumble, triggering a ceiling collapse. Every creature in the room must make a DC 15 Dexterity saving throw. A creature takes 11 (2d10) bludgeoning damage from falling rubble on a failed save, or half as much on a successful one. Any creature still in the room 1 round later is buried and killed as the chamber fills with stone, at which point the area becomes impassible.
+	- A character can climb the statue and pry loose a gem with a DC 10 Strength check. If either gem is removed, the character must succeed on a DC 12 Dexterity saving throw or the six pillars that line the walls crumble, triggering a ceiling collapse. Every creature in the room must make a DC 15 Dexterity saving throw. A creature takes `dice: 2d10` bludgeoning damage from falling rubble on a failed save, or half as much on a successful one. Any creature still in the room 1 round later is buried and killed as the chamber fills with stone, at which point the area becomes impassible.
 - The table is strewn with notes and maps showing Nezzar's efforts at exploring the mine so far. There is also a sack of treasure amid the papers
 ## Development
 - Goes invisible if warned.
