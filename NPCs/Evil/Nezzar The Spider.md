@@ -58,6 +58,8 @@ stats:
 skillsaves:
   - perception: 5
   - stealth: 9
+saves:
+  - constitution: 7
 damage_vulnerabilities: ""
 damage_resistances: ""
 damage_immunities: ""
@@ -89,9 +91,9 @@ actions:
   - name: Bite
     desc: "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 2 (1d4) piercing damage plus 9 (2d8) poison damage."
   - name: Longsword
-    desc: "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) magical slashing damage, or 8 (1d10 + 3) magical slashing damage if used with two hands."
+    desc: "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 1 (2d6 + 3) magical slashing damage, or 1 (2d8 + 3) magical slashing damage if used with two hands."
   - name: Longbow
-    desc: "Ranged Weapon Attack: +6 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) poison damage."
+    desc: "Ranged Weapon Attack: +6 to hit, range 150/600 ft., one target. Hit: 1 (1d8 + 3) piercing damage plus 1 (1d8) poison damage."
 mythic_description: "Nezzar can forgo one of its attacks to initiate a battlefield action. A battlefield action takes one or more turns to resolve. If a battlefield action resolves on its turn, it can't use that battlefield action again untill its next turn."
 mythic_actions:
   - name: "Summon"

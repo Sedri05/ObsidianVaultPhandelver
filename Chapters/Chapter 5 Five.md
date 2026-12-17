@@ -157,3 +157,43 @@ Precocious ten-year-old focused on rebuilding. **DC14 Persuasion** to talk while
 - **Small Shadows.** She and Trilena saw three squat shadows flee and heard shrill voices in an unknown language just before the collapse.
 - **Stolen Centerpiece.** Deduces the shimmery black archway centerpiece was taken without replacement.
 Trilena and Tamara can explain Tymora's shrine traditions if needed.
+# Sleeping Giant
+With the Redbrands curtailed, the Sleeping Giant has few patrons, mostly for cheap drinks. It houses curios, including an obelisk shard in the bar, rumored to be part of the petrified giant. Goblins broke in at night, smashed the bar for the shard, and ransacked the kitchen before dwarf owner [[Grista]] chased them off, causing heavy damage.
+### Crime Scene 
+When investigating, read:
+```
+The taproom of the Sleeping Giant is quiet, save for the occasional thunk of tankard against table. The bar itself is in shambles, the wooden stiles smashed to splinters and the top split in half. Nevertheless, a tall purple tiefling works behind the broken counter, diligently cleaning mugs and plates under the watchful eye of the surly dwarf owner, Grista.
+```
+[[Greska]] hates Harbin's rule but wants the vandals punished and lets the party look around. Nervous tiefling bartender Wheel-of-Fortune, new to Phandalin, is also there.
+#### Investigating the Bar.
+Splintered bar; lockbox broken and looted. Carved graffiti under the counter.
+#### The Clue.
+Graffiti reads "Zorz ws here" ("Zorzula was here"), referencing [[Zorzula's Rest]] to help locate the goblins' lair.
+#### Investigating the Kitchen.
+Less damaged than the bar, though food barrels/crates are ransacked. **DC15 Perception** spots stray copper and silver coins dropped from the goblins' bag (total 5 sp, 7 cp). The trail leads to the fireplace, where goblins fled; going to the roof starts "Encounter: Rooftop Stash."
+### Talking to Wheel-of-Fortune
+Helpful; offers free drinks. If accepted, read:
+```
+In a smooth motion, Wheel-of-Fortune grabs a clean mug and fills it to the brim. Before handing it to you, the tiefling moves to tap the mug against the counter, only to stop mid-motion and blush sheepishly.
+```
+Says a "lucky" black stone shard used to be in the counter for tapping mugs. **DC12 Insight** reveals they're hiding that poured drinks went slightly "off" (headache-inducing ale, iridescent mead), the shard caused this, not a curse. Wasn't there during the raid; points to [[Greska]] for details.
+### Talking to Greska
+Grudgingly shares:
+- **Awakened Rudely.** Woke to shattering wood; saw five small creatures wrecking the bar and ransacking the kitchen.
+- **Churlish Children.** Thought they were kids at first, then saw long flat ears, sharpened teeth, and weapons.
+- **Damaged Bar.** Ignored most food, focused on smashing the bar.
+- **Fled When Chased.** Chased them with a broom; several fled up the chimney via the fireplace.
+Didn't recognize them as goblins; claims the black stone had no special properties.
+### Encounter: Rooftop Stash
+Three goblins return to the roof for the dropped coin bag. 
+When following coins to the roof or finishing the investigation, read:
+```
+A shrill shriek echoes from the roof of the Sleeping Giant. You see three goblin figures standing atop the building, muscles tensed in surprise. Green energy crackles around the fists of two of the goblins. The third wields a blade of the same energy and hefts a large cloth sack over her shoulder.
+```
+One goblin psi commander (with sword and sack) and two goblin psi brawlers attack when spotted. They try to keep the two-story roof high ground. Once one falls, the rest flee and drop the bag.
+#### Enemies
+- [[Goblin Psi Commander]]
+- 2 [[Goblin Psi Brawler]]
+#### Treasure.
+- Bag holds 14gp. 
+Returning it to Greska earns free, though mediocre, meals for a week. 

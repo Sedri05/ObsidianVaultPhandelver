@@ -39,5 +39,5 @@ reactions:
   - name: "Nimble Escape"
     desc: "The goblin takes the Disengage or Hide action."
   - name: "Psionic Shield"
-    desc: "When the goblin or one of its allies within 15 feet of it is hit by an attack roll, the goblin conjures a shield of force. The target of the attack gains a +3 bonus to its AC against the triggering attack roll, potentially causing it to miss."
+    desc: "When the goblin or one of its allies within 15 feet of it is hit by an attack roll, the goblin conjures a shield of force. The target of the attack gains a plus 3 bonus to its AC against the triggering attack roll, potentially causing it to miss."
 ```
