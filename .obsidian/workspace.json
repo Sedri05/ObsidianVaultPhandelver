@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Monsters/Aberrations/Otyugh.md",
+                "file": "Chapters/Chapter 5 Five.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Otyugh"
+              "title": "Chapter 5 Five"
+            }
+          },
+          {
+            "id": "a87c5a8ccf902d7c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NPCs/Friendly/Trilena Stonehill.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Trilena Stonehill"
             }
           },
           {
@@ -27,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NPCs/Friendly/Gwyn Oresong.md",
+                "file": "NPCs/Friendly/Tamara Stonehill.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Gwyn Oresong"
+              "title": "Tamara Stonehill"
             }
           },
           {
@@ -83,7 +97,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "sildar",
+                "query": "tamara",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -254,15 +268,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "13f9c8b9bc2a863a",
+  "active": "bf2eefbf1c9bceab",
   "lastOpenFiles": [
+    "NPCs/Friendly/Tamara Stonehill.md",
+    "NPCs/Friendly/Trilena Stonehill.md",
+    "NPCs/Friendly/Toblen Stonehill.md",
     "Chapters/Chapter 5 Five.md",
-    "Monsters/Aberrations/Otyugh.md",
     "NPCs/Friendly/Gwyn Oresong.md",
+    "Monsters/Aberrations/Goblin Psi Brawler.md",
+    "NPCs/Friendly/Ander.md",
+    "Monsters/Aberrations/Otyugh.md",
     "NPCs/Friendly/Sildar Hallwinter.md",
     "Chapters/Chapter 4 Four.md",
     "Images/Pasted image 20261217140947.png",
-    "Monsters/Aberrations/Goblin Psi Brawler.md",
     "Monsters/Aberrations/Goblin Psi Commander.md",
     "Orginizations/Sawplee.md",
     "NPCs/Evil/Ruxithid the Chosen.md",
@@ -279,10 +297,6 @@
     "Items/Given/Boots of Levitation.md",
     "Monsters/Undeads/Zombies/Zombie Duergar.md",
     "Monsters/Undeads/Zombies/Ogre Zombie.md",
-    "Monsters/Undeads/Ghoul.md",
-    "Monsters/Undeads/Ghast.md",
-    "Monsters/Monstrosities/Grick.md",
-    "Monsters/Undeads/Zombies/Zombie Duergar Brute.md",
     "Items/Not Given",
     "Items/Given",
     "Images/Pasted image 20261201040714.png",

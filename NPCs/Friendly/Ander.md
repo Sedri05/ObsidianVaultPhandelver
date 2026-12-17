@@ -1,11 +1,11 @@
-**Race:**
-**Age:**
-**Gender:**
+**Race:** Halfling
+**Age:** Teenager
+**Gender:** Male
 **Occupation:** Merchant Clerk
 **Association:**
 **Alignment:**
 **Location:** [[Barthen's Provisions]]
-**Personality:**
+**Personality:** Wide-eyed, Fast-talking.
 **About:**
 - 
 

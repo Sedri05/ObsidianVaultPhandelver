@@ -1,3 +1,4 @@
+
 # Checklist
 - [ ] Meet Harbin
 - [ ] Investigate Crimes
@@ -82,29 +83,77 @@ As the characters' investigation proceeds, they find clues about the goblins' go
 # Stolen Shards
 The goblins have committed the following crimes to retrieve the obelisk shards. All these events happened in the last few days.
 ## Barthen's Well 
-Behind Barthen's Provisions. Built years ago with scavenged material, including an obelisk shard used as the winch drum. Last night, goblins stole the shard, destroying the well. Clerk Ander interrupted them. They jumped into the well and caved in a tunnel to hide the path to Zorzula's Rest, damming the river and waking an otyugh.
+Behind Barthen's Provisions. Built years ago with scavenged material, including an obelisk shard used as the winch drum. Last night, goblins stole the shard, destroying the well. Clerk Ander interrupted them. They jumped into the well and caved in a tunnel to hide the path to [[Zorzula's Rest]], damming the river and waking an [[Otyugh]].
+### Crime Scene
+When investigating, read: 
+```
+The modest red-brick well behind Barthen's Provisions is dilapidated and crumbling. The well's walls are toppled over. Chunks of brick and stone litter the nearby grass, and the well's roof is splintered and caved in. The well's winch and pulley have been smashed to pieces.
+```
+**DC15 Investigation:** Mechanism can be reassembled, but the winch's drum is missing. 
+**Passive Perception 15:** Hear a low, gurgling growl from the well. 
+**DC17 Nature:** It's an irritated creature.
+### Talking to Ander
+[[Ander]] was taking stock during the attack. Waits at Barthen's Provisions and reveals:
+- **Base of Operations.** One vandal shouted, "Hurry! Back to the Rest!" before jumping into the well.
+- **Description.** "Bit bigger than me, long flat ears, big heads, hands glowing with strange magic."
+- **Dry Well.** Dry since the attack; suspects they dammed the water source.
+- **Strange Behavior.** Arrived at sundown, ignored store stock, only attacked the well.
+#### The Clue.
+"The Rest" helps determine the goblins' outpost name. 
+#### Helping Ander.
+Barthen wants the water restored, though Ander doesn't. DC 13 Persuasion: Drawing water gives Ander vivid nightmares. He thinks it's cursed and is glad it's broken. The shard caused the nightmares; the well is safe now that it's gone.
+### Encounter: Well Cavern
+Climb down 20 feet with rope (Ander lends some) via **DC10 Athletics**. Failure: fall, take `dice: 2d6` bludgeoning damage, prone.
+When entering, read: 
+```
+The smell of damp earth, tinged with acrid rot, fills your nose. What looks like the remains of an underground river snakes through this cavern, though a pile of dark rocks blocks its headstream. In the far corner is the source of that scent: a pile of carrion and sewage being dragged by a fleshy, three-legged creature.
+```
+Hostile [[otyugh]]. Falling attracts it immediately; otherwise, DC 11 Stealth to avoid notice.
+#### Cave-In.
+1 hour to dig out alone; -10 minutes per helper (min 10 minutes). The northern tunnel exits east near [[Zorzula's Rest]] (outpost not visible). Characters can go there now, though they should check other crime scenes first.
+## Miner's Exchange
+During initial construction of the Miner's Exchange, miners embedded an obelisk shard into the ceremonial cornerstone. Days ago, [[Sawplee]] goblins used stolen mining supplies to hack it out. Now the building leans precariously, and the guild is desperate to repair it.
+### Crime Scene
+When investigating, read:
+```
+You hear the snapping of wood beams and grinding of stone as you near the Miner's Exchange, quickly followed by panicked shouts. The structure slants precariously as miners clamber around the building's foundation. Standing to one side is Guild Master Halia, her expression tense as she barks orders.
+```
+Halia leads the repairs and refuses to talk until the building is secure.
+#### Repairing the Building.
+Characters can help by making a **DC12 Strength** or **DC12 Dexterity** check (advantage with relevant artisan's tools). Two successes finish the repairs. On failure, Halia tells them to stay out of the way until miners finish. Unconventional magic or tools can also work at DM discretion.
+### Talking to Halia
+Once repaired, Halia reveals:
+- **Lone Witness.** Goblins attacked one evening while the rest of the guild was drinking at the Sleeping Giant.
+- **Stolen Stone.** She fought them off, but couldn't stop them from taking a piece of the cornerstone.
+- **Swapping Blows.** She was injured and couldn't pursue, though she hurt a few badly—they couldn't have gotten far.
+- **Strange Magic.** One goblin pushed her with an invisible magical force.
 
-Crime Scene p81 When investigating, read: The red-brick well behind Barthen's Provisions is crumbling, walls toppled, roof caved in, and winch/pulley smashed.
-
-DC 15 Investigation: Mechanism can be reassembled, but the winch's drum is missing. Passive Perception 15+: Hear a low, gurgling growl from the well. DC 17 Nature: It's an irritated creature.
-
-Talking to Ander p82 Teenage halfling commoner/clerk. Was taking stock during the attack. Waits at Barthen's Provisions and reveals:
-
-- Base of Operations. One vandal shouted, "Hurry! Back to the Rest!" before jumping into the well.
-    
-- Description. "Bit bigger than me, long flat ears, big heads, hands glowing with strange magic."
-    
-- Dry Well. Dry since the attack; suspects they dammed the water source.
-    
-- Strange Behavior. Arrived at sundown, ignored store stock, only attacked the well.
-    
-
-The Clue. "The Rest" helps determine the goblins' outpost name. Helping Ander. Barthen wants the water restored, though Ander doesn't. DC 13 Persuasion: Drawing water gives Ander vivid nightmares. He thinks it's cursed and is glad it's broken. The shard caused the nightmares; the well is safe now that it's gone.
-
-Encounter: Well Cavern p82 Climb down 20 feet with rope (Ander lends some) via DC 10 Athletics. Failure: fall, take 7 (2d6) bludgeoning damage, prone. (Map 5.1)
-
-When entering, read: Damp earth and rot fill the air. A dry underground river runs through the cavern, blocked by dark rocks. In the far corner, a fleshy, three-legged creature drags carrion and sewage.
-
-Hostile otyugh. Falling attracts it immediately; otherwise, DC 11 Stealth to avoid notice.
-
-Cave-In. 1 hour to dig out alone; -10 minutes per helper (min 10 minutes). The northern tunnel exits east near Zorzula's Rest (outpost not visible). Characters can go there now, though they should check other crime scenes first.
+Following the Goblins. Halia only knows a strange "lucky stone" is missing from the cornerstone. She points toward the woods south of Phandalin.
+### Encounter: Goblin Camp
+An hour's walk from Phandalin. Uninjured goblins took the shard to [[Zorzula's Rest]]; the wounded stayed behind.
+Tents and a small fire sit in a clearing. Approaching characters overhear in Common: `Hope the others made it back, else Ruxithid's gonna have our heads!`
+4 [[Goblin Psi Brawler]] remain. **DC16 Stealth** to avoid notice; otherwise, they are hostile. If one dies, the others try to surrender.
+#### The Clue.
+The goblin leader's name is Ruxithid. Can be discovered by eavesdropping.
+#### Interrogating the Goblins. 
+Captured or charmed goblins can be questioned (See: [[#What the Goblins Know]]). Harbin Wester reluctantly holds them in the Townmaster's Hall jail cells.
+## Shrine of Luck
+Built from scavenged wild stones, the Shrine of Luck held an obsidian obelisk shard in its archway until goblins stole it early one morning, collapsing the arch and damaging the shrine.
+### Crime Scene
+When investigating, read:
+```
+Once a striking cairn of colorful rocks and offerings to Tymora, this shrine now looks precarious. You see two figures attempting to move some of the shrine's larger rocks: the elf Sister Garaele and a human girl no more than ten years old.
+```
+The girl is [[Tamara Stonehill]] ([[Toblen Stonehill]]'s daughter). Early one morning, she and her mother [[Trilena Stonehill]] arrived to pray as part of the shrine collapsed and three small creatures (goblins) fled with a stone. Tamara sorts usable rubble while Trilena gets food and water from the Stonehill Inn.
+#### Sister Garaele. 
+Returned from a Harper mission hours after the attack; knows little and refers characters to Trilena and Tamara. Upset by the desecration, she welcomes help rebuilding/rededicating. Attempt a **DC15 Survival**, **DC15 Religion**, or **DC15 Acrobatics** check; failure crumbles the shrine further and deals `dice: 1d4` bludgeoning damage. Three successes repair it.
+#### Investigating the Scene.
+Searching reveals a broken mining pick in the rubble, small hasty footprints down an alley, and an axe embedded in a nearby building wall.
+#### The Clue.
+**DC17 History** on the axe identifies duergar runes. Gwyn Oresong recognizes them immediately, helping lead the party to [[Zorzula's Rest]].
+#### Talking to Tamara
+Precocious ten-year-old focused on rebuilding. **DC14 Persuasion** to talk while she works, or freely once repaired. She knows:
+- **Regular Worship.** Visited at dawn for their weekly Tymora offering when the shrine caved in.
+- **Small Shadows.** She and Trilena saw three squat shadows flee and heard shrill voices in an unknown language just before the collapse.
+- **Stolen Centerpiece.** Deduces the shimmery black archway centerpiece was taken without replacement.
+Trilena and Tamara can explain Tymora's shrine traditions if needed.
