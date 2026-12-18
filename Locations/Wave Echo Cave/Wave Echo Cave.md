@@ -129,7 +129,7 @@ On the wizard:
 - [[Wand of Magic Missiles]].
 # W11 North Quarters
 ```
-Old stone bunks line the walls of these quarters, which are lit and heated by a glowing iron brazier in the middle of the room. Six bugbears, including one who is larger than the others, lounge in the room, grumbling about their hunger.
+Old stone bunks line the walls of these quarters, which are lit and heated by a glowing iron brazier in the middle of the room. Multiple bugbears, including one who is larger than the others, lounge in the room, grumbling about their hunger.
 ```
 If the party enters from the west, add:
 ```

@@ -22,8 +22,10 @@ senses: "darkvision 120 ft., passive Perception 14"
 languages: "Common, Elvish, Undercommon"
 cr: 2
 traits:
+  - name: Legendary Resistance (2/day)
+    desc: "If the spider fails a saving throw, it can choose to succeed instead."
   - name: "Special Equipment"
-    desc: "Nezznar has a fully charged spider staff (see appendix B)."
+    desc: "Nezznar has a fully charged [[Spider Staff]] (see appendix B)."
   - name: "Fey Ancestry"
     desc: "Nezznar has advantage on saving throws to avoid or end the charmed condition on himself, and magic can't put him to sleep."
   - name: "Sunlight Sensitivity"
@@ -59,7 +61,10 @@ skillsaves:
   - perception: 5
   - stealth: 9
 saves:
-  - constitution: 7
+  - con: 7
+  - Wis: 5
+  - Int: 4
+  - Str: 6
 damage_vulnerabilities: ""
 damage_resistances: ""
 damage_immunities: ""
@@ -70,7 +75,7 @@ cr: "6"
 bestiary: true
 traits:
   - name: Legendary Resistance (2/day)
-    desc: "If the verdant portector fails a saving throw, it can choose to succeed instead."
+    desc: "If the spider fails a saving throw, it can choose to succeed instead."
   - name: Fey Ancestry
     desc: The drider has advantage on saving throws against being charmed, and magic can't put the drider to sleep.
     attack_bonus: 0

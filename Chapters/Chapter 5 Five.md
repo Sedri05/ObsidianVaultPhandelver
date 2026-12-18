@@ -12,7 +12,7 @@ The characters should be 5th level when this chapter begins. In this chapter, ch
 # Goblins' Story
 The goblins at the heart of this chapter's adventure are part of an enclave whose ancestors have inhabited an abandoned duergar mining outpost called [[Zorzula's Rest]] for generations. Centuries ago, the outpost was conquered by mind flayers, and the goblins there were exposed to the illithids' strange powers, leading a subset of the goblins to develop unusual psionic powers. The mind flayers eventually left, but the goblins remained, sequestered from the rest of the world until recently when the mind flayer fanatics called on them. Some of these goblins' descendants possess psionic powers, as evidenced by the [[Goblin Psi Commander]] and [[Goblin Psi Brawler]] that make up their ranks. Collectively, the goblins call themselves the Sawplees: a simplification of the word for "goblin" in the illithids' dialect of Deep Speech.
 
-In recent weeks, the Sawplee goblins' leader found a mysterious gemstone. Unknown to [[Ruxithid the Chosen]], a new group of mind flayer fanatics that draw power from the Far Realm planted it for him to find. The gemstone lets Ruxithid telepathically communicate with the mind flayers, who he believes are gods. The mind flayers demand that Ruxithid's goblins find peculiar, black stone shards that came from an ancient obelisk once erected in the wilds outside of Phandalin. The obelisk originated in the ancient Netherese empire and is said to have transformative capabilities, although the goblins know very little about its properties or history. The goblins know only that their "gods" traced some of the obelisk's shards to Phandalin, covet the shards for some greater purpose, and demand the Sawplees' help.
+In recent weeks, the [[Sawplee]] goblins' leader found a mysterious gemstone. Unknown to [[Ruxithid the Chosen]], a new group of mind flayer fanatics that draw power from the Far Realm planted it for him to find. The gemstone lets Ruxithid telepathically communicate with the mind flayers, who he believes are gods. The mind flayers demand that [[Ruxithid]]'s goblins find peculiar, black stone shards that came from an ancient obelisk once erected in the wilds outside of Phandalin. The obelisk originated in the ancient Netherese empire and is said to have transformative capabilities, although the goblins know very little about its properties or history. The goblins know only that their "gods" traced some of the obelisk's shards to Phandalin, covet the shards for some greater purpose, and demand the [[Sawplee]]s' help.
 
 While communing with their Far Realm patron, the mind flayers learned that four obelisk shards have been hidden around Phandalin for ages. (More about the mind flayers' story can be found in subsequent chapters.) It is the hunt for the shards that serves as the impetus for the goblins' crime spree. However, many of the goblins are taking the opportunity to wreak havoc across town simply for the fun of it.
 
@@ -22,7 +22,7 @@ When the characters return to [[Phandalin]] read the following.
 The rumbling of an agitated crowd greets your journey back into town. It takes only a moment to locate the source of this cacophony: the home of townmaster Harbin Wester. A gaggle of townsfolk has gathered, some shouting for Harbin to come outside and others decrying his leadership. A few individuals in the crowd display minor injuries, and all seem anxious and frustrated.
 ```
 The crowd's displeasure stems from the crimes happening around town. Characters who have a **passive Perception of 13** or higher can pick out the following snippets of conversation from the crowd:
-- A halfling woman complains, "I thought the Redbrands were bad, but at least they never smashed the bar. Who does that?"
+- A halfling woman complains, `"I thought the Redbrands were bad, but at least they never smashed the bar. Who does that?"`
 - A human miner shouts, `"The Exchange is falling over, and some of my friends are missin'!"`
 - An annoyed elf man in a baker's apron says, `"If I see one more of those gremlins come near my shop, I'm hitting them with a rolling pin. I can't take it!"`
 - A frazzled human woman soothes the toddler in her arms. `"It'll be all right," she says. "We just can't play outside after sundown, okay?"`
@@ -33,7 +33,6 @@ Harbin tells the characters the following:
 ```
 I understand that they're angry, but do they expect me to take care of everything? I can't take on a gaggle of no-good ruffians by myself. I can't stop anyone who's determined from breaking buildings and stealing things. Absurd!
 ```
-
 # Crimes and Chaos
 Harbin describes the crime scenes once the characters accept his quest.
 - **Barthen's Well**, behind Barthen's Provisions, where the goblins smashed the well winch before fleeing underground.
