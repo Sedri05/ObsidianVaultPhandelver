@@ -1,0 +1,2 @@
+  - name: "Cone"  
+    desc: "The _ charges up an attack. Until the beginning of its next turn, whenever a creature deals damage to it, the _ turns to face that creature if it is within range of this attack. At the beginning of its next turn, the _ can release the attack, targeting all spaces within a 30ft. cone in front of it. Each creature in that area must make a DC_ Dexterity saving throw, taking 1 (3d10) slashing damage on a failed save, or half as much damage on a successful one."

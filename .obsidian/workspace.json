@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chapters/Chapter 5 Five.md",
+                "file": "Monsters/Constructs/Shield Guardian.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapter 5 Five"
+              "title": "Shield Guardian"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "rechar",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -228,6 +228,21 @@
   },
   "active": "d0d00412b973a6c7",
   "lastOpenFiles": [
+    "NPCs/Evil/Ruxithid the Chosen.md",
+    "Monsters/Constructs/Shield Guardian.md",
+    "NPCs/Neutral/Fog Eye.md",
+    "Chapters/Chapter 5 Five.md",
+    "Templates/Battlefield Action Cleave.md",
+    "Templates/Battlefield Action Cone.md",
+    "Templates/Battlefield Action Ray.md",
+    "Templates/Battlefield Action Summon.md",
+    "Templates/Battlefield Actions Main.md",
+    "Conditions/Numbed.md",
+    "Conditions/Dazed.md",
+    "Conditions/Stunned.md",
+    "Templates/Battlefield Action Erruption.md",
+    "Templates/Battlefield Action Heal.md",
+    "Items/Not Given/Giant Throwing Hammer.md",
     "Monsters/Beasts/Giant Octopus.md",
     "Locations/Wave Echo Cave/Wave Echo Cave.md",
     "Players/Zark.md",
@@ -239,22 +254,7 @@
     "Monsters/Humanoids/Goblins/Bugbear Chief.md",
     "Items/Not Given/Wand of Magic Missiles.md",
     "Monsters/Aberrations/Goblin Psi Commander.md",
-    "Monsters/Aberrations/Goblin Psi Brawler.md",
-    "Locations/Zorzula's Rest.md",
-    "Chapters/Chapter 5 Five.md",
-    "NPCs/Friendly/Trilena Stonehill.md",
-    "NPCs/Friendly/Tamara Stonehill.md",
-    "NPCs/Friendly/Toblen Stonehill.md",
-    "NPCs/Friendly/Gwyn Oresong.md",
-    "NPCs/Friendly/Ander.md",
-    "Monsters/Aberrations/Otyugh.md",
-    "NPCs/Friendly/Sildar Hallwinter.md",
-    "Chapters/Chapter 4 Four.md",
     "Images/Pasted image 20261217140947.png",
-    "Orginizations/Sawplee.md",
-    "NPCs/Evil/Ruxithid the Chosen.md",
-    "NPCs/Friendly/Harbin Wester.md",
-    "Items/Given/Boots of Striding and Springing.md",
     "Items/Not Given",
     "Items/Given",
     "Images/Pasted image 20261201040714.png",

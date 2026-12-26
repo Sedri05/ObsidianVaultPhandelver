@@ -1,1 +1,1 @@
-mythic_description: "The _ can forgo one of its attacks to initiate a battlefield action. A battlefield action takes one or more turns to resolve."
+mythic_description: "At the end of _ turn it initiate a battlefield action. A battlefield action takes one or more turns to resolve. But usually resolves at the start of this creature's next turn."
