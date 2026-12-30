@@ -13,12 +13,66 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Monsters/Constructs/Shield Guardian.md",
+                "file": "Monsters/Undeads/Feral Ashenwight.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Shield Guardian"
+              "title": "Feral Ashenwight"
+            }
+          },
+          {
+            "id": "906b2939eeb5f800",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Aberrations/Goblin Psi Commander.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Goblin Psi Commander"
+            }
+          },
+          {
+            "id": "a9224655ca19dea9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Aberrations/Goblin Psi Brawler.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Goblin Psi Brawler"
+            }
+          },
+          {
+            "id": "b20c72f4d1de4fd4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Humanoids/Goblins/Goblin.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Goblin"
             }
           }
         ]
@@ -55,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "rechar",
+                "query": "ashenw",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -228,10 +282,17 @@
   },
   "active": "d0d00412b973a6c7",
   "lastOpenFiles": [
+    "Locations/Zorzula's Rest.md",
+    "Monsters/Undeads/Feral Ashenwight.md",
+    "Monsters/Humanoids/Goblins/Goblin.md",
+    "Monsters/Aberrations/Goblin Psi Brawler.md",
+    "Monsters/Aberrations/Goblin Psi Commander.md",
+    "Locations/Wave Echo Cave.md",
+    "Chapters/Chapter 5 Five.md",
     "NPCs/Evil/Ruxithid the Chosen.md",
+    "Locations/Wyvern Tor.md",
     "Monsters/Constructs/Shield Guardian.md",
     "NPCs/Neutral/Fog Eye.md",
-    "Chapters/Chapter 5 Five.md",
     "Templates/Battlefield Action Cleave.md",
     "Templates/Battlefield Action Cone.md",
     "Templates/Battlefield Action Ray.md",
@@ -244,16 +305,9 @@
     "Templates/Battlefield Action Heal.md",
     "Items/Not Given/Giant Throwing Hammer.md",
     "Monsters/Beasts/Giant Octopus.md",
-    "Locations/Wave Echo Cave/Wave Echo Cave.md",
     "Players/Zark.md",
     "Items/Not Given/Spider Staff.md",
     "NPCs/Evil/Nezzar The Spider.md",
-    "Monsters/Humanoids/Goblins/Bugbear.md",
-    "Monsters/Beasts/Giant Spider.md",
-    "Monsters/Monstrosities/Doppelganger.md",
-    "Monsters/Humanoids/Goblins/Bugbear Chief.md",
-    "Items/Not Given/Wand of Magic Missiles.md",
-    "Monsters/Aberrations/Goblin Psi Commander.md",
     "Images/Pasted image 20261217140947.png",
     "Items/Not Given",
     "Items/Given",

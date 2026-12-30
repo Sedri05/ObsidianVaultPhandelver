@@ -46,7 +46,7 @@ actions:
     damage_bonus: 4
 reactions:
   - name: Shield
-    desc: When a creature makes an attack against the wearer of the guardian's amulet, the guardian grants a +2 bonus to the wearer's AC if the guardian is within 5 feet of the wearer.
+    desc: When a creature makes an attack against the wearer of the guardian's amulet, the guardian grants a \+2 bonus to the wearer's AC if the guardian is within 5 feet of the wearer.
     attack_bonus: 0
 
 ```
