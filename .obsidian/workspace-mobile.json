@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
+                "file": "Locations/Zorzula's Rest.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ancient Giant Constrictor Snake"
+              "title": "Zorzula's Rest"
             }
           }
         ]
@@ -184,12 +184,12 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "omnisearch:Omnisearch": false,
-      "obsidian-git:Open Git source control": false,
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
   "active": "8a3fbe0c29f6868c",
   "lastOpenFiles": [
+    "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
     "NPCs/Friendly/Hjoldak Hallowhelm.md",
     "Monsters/Undeads/Psionic Ashenwight.md",
     "Monsters/Beasts/Giant Badger.md",
