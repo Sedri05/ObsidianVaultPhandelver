@@ -13,6 +13,23 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Locations/Zorzula's Rest.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Zorzula's Rest"
+            }
+          },
+          {
+            "id": "12987283e4c27a82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "NPCs/Evil/Ruxithid the Chosen.md",
                 "mode": "source",
                 "source": false,
@@ -25,12 +42,12 @@
             }
           },
           {
-            "id": "6bd25cc27f325734",
+            "id": "e1d520c870639e47",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Items/Not Given/Gem of Brightness.md",
+                "file": "Monsters/Constructs/Shield Guardian.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,129 +55,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Gem of Brightness"
-            }
-          },
-          {
-            "id": "61e8c6a1266ea331",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Aberrations/Otyugh Mutate.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Otyugh Mutate"
-            }
-          },
-          {
-            "id": "0bfd4f27528898f7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Monstrosities/Grick.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Grick"
-            }
-          },
-          {
-            "id": "3594cefe85d9d07d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Undeads/Psionic Ashenwight.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Psionic Ashenwight"
-            }
-          },
-          {
-            "id": "da2ea42657e9aa94",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Undeads/Feral Ashenwight.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Feral Ashenwight"
-            }
-          },
-          {
-            "id": "906b2939eeb5f800",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Aberrations/Goblin Psi Commander.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Goblin Psi Commander"
-            }
-          },
-          {
-            "id": "a9224655ca19dea9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Aberrations/Goblin Psi Brawler.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Goblin Psi Brawler"
-            }
-          },
-          {
-            "id": "b20c72f4d1de4fd4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Humanoids/Goblins/Goblin.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Goblin"
+              "title": "Shield Guardian"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -365,10 +264,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d0d00412b973a6c7",
+  "active": "12987283e4c27a82",
   "lastOpenFiles": [
-    "Locations/Zorzula's Rest.md",
     "Monsters/Constructs/Shield Guardian.md",
+    "Templates/Battlefield Action Ray.md",
+    "NPCs/Evil/Ruxithid the Chosen.md",
+    "Templates/Battlefield Actions Main.md",
+    "Locations/Zorzula's Rest.md",
     "Items/Not Given/Gem of Brightness.md",
     "Monsters/Constructs/Fiending Auger.md",
     "Items/Not Given/Ring of Mind Shielding.md",
@@ -388,11 +290,8 @@
     "Social Encounters/The Unbreakable Dimensional Door.md",
     "Items/Given/Iron Guard Greatsword.md",
     "Locations/Phandalin/Lionshield Coster.md",
-    "NPCs/Evil/Ruxithid the Chosen.md",
     "Monsters/Undeads/Flameskull.md",
     "NPCs/Evil/Ssarnak.md",
-    "Templates/Item.md",
-    "Items/Not Given/Hat of Hyrum.md",
     "Images/Pasted image 20261217140947.png",
     "Items/Not Given",
     "Items/Given",

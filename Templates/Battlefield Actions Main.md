@@ -1,1 +1,1 @@
-mythic_description: "At the end of _ turn it initiate a battlefield action. A battlefield action takes one or more turns to resolve. But usually resolves at the start of this creature's next turn."
+mythic_description: "At the end of _ turn it can initiate a battlefield action. A battlefield action takes one or more turns to resolve. But usually resolves at the start of this creature's next turn."
