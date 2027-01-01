@@ -2,5 +2,6 @@
   "readableLineLength": true,
   "showInlineTitle": true,
   "strictLineBreaks": false,
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "mobileNativeInterface": true
 }

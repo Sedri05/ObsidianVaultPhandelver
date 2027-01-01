@@ -4,5 +4,6 @@
     "colors"
   ],
   "showRibbon": true,
-  "autoFullScreen": true
+  "autoFullScreen": true,
+  "floatingNavigation": true
 }
