@@ -162,23 +162,34 @@ The acrid scent of sewage bombards your senses. The tunnel opens to reveal a cav
 
 ```
 * **Creature.** Otyugh mutate (warped by mind flayer energy). **DC15 Arcana** recognizes it as an otyugh (advantage if encountered otyugh beneath Barthen's well in Phandalin). **DC12 Stealth** avoids notice; attacks immediately if noticed.
-* **Treasure.** Passive Perception 14+ spots a luminous war pick inside its translucent gut; retrievable once slain.
+### Treasure
+- [[Gauntlets of the Underdog]]
+### Enemies
+ - [[Otyugh Mutate]]
 ## Z17: Shrine to Ilsensine
 ```
 This sparse cavern contains the statue of a heroic dwarf wearing ceremonial armor, but the monument is broken into large chunks. The statue's decapitated head is lying on the floor. Scrawled into the statue's base is a strange symbol. Smears of a strange, dark, dripping fluid mar the iconography.
 ```
 * **Lore.** **DC17 Religion** identifies defaced shrine of Ilsensine (illithid deity) built atop a duergar statue, recently destroyed by goblins under Ilvaash's compulsion via Ruxithid.
-* **Evil Energy.** First touch/examination triggers **DC20 Charisma** saving throw. On failure: piercing headache, alien tendrils flash when blinking, vulnerability to psychic damage until removed by curse-lifting magic (e.g., greater restoration, remove curse).
-* **Treasure.** **DC15 Investigation** finds a ring of mind shielding in the rubble.
+* **Evil Energy.** First touch/examination triggers **DC20 Charisma** saving throw. On a failed save, the character is plagued by a piercing headache, and whenever the character closes or opens their eyes, they briefly see a flash of shadowy, alien tendrils creeping at the edge of their vision. Additionally, the character has vulnerability to psychic damage until removed by curse-lifting magic (e.g., greater restoration, remove curse).
+### Treasure
+- [[Ring of Mind Shielding]]
 ## Z18: Storage Chamber
 ```
 Stacks of crates fill this chamber. Some are half-covered by dusty tarps that barely hide the ore within, while others are nailed shut. The creak of metal echoes from a conveyor of buckets that runs from the floor of the cavern to a hole near the ceiling. A set of mine cart tracks pass through the northwest end of the cavern.
 A massive, conical iron drill, its insides roaring alight with blazing red fire, charges toward you with a piercing screech.
 ```
 * **Combat.** Fiendish auger attacks intruders on sight.
-* **Treasure.** Open crates hold 30 lb unrefined iron ore (Phandalin smith refines into seven ingots worth 25 gp each). Three sealed crates (**DC12 Athletics** each to pry open) hold: translucent light-blue crystal shard (gem of brightness), four blue quartz chunks (30 gp each), and fist-sized amethyst (250 gp).
 * **Bucket Conveyor.** Connects to Z7 forge if repaired. **DC15 Acrobatics** to ride, or fall 10 ft taking 3 (1d6) bludgeoning damage.
 * **Mine Carts.** Automatically slow without stopping completely for safe loading.
+### Treasure
+- 30lbs of unrefined iron in crates. (can be refined into 7 ingots worth 25gp each)
+3 Crates requiring **DC12 Athletics** to open each.
+- [[Gem of Brightness]]
+- 4 Blue quartz chunks | 30gp, 1lbs each
+- Fist-sized amethyst | 250gp.
+### Enemies
+- [[Fiending Auger]]
 ## Z19: Sanctum Crossing
 ```
 The thick heat of the churning lava below washes over the stone bridge. At the far end is an obsidian pyramid. Its faces bear relief carvings of ancient dwarves feasting, celebrating, and tending to their injured. Its vertices are carved with intricate geometric patterns inlaid with silver. A recessed double door stands before the pyramid. The door's faces are adorned with runes and circular channels glowing faintly with green energy.

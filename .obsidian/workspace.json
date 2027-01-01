@@ -11,18 +11,55 @@
             "id": "d0d00412b973a6c7",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/community-plugins.json",
-                "bFile": ".obsidian/community-plugins.json",
-                "aRef": ""
+                "file": "Locations/Zorzula's Rest.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "diff",
-              "title": "Diff: community-plugins.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Zorzula's Rest"
             }
           },
           {
-            "id": "ef4b2e74a325dfc6",
+            "id": "6bd25cc27f325734",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Items/Not Given/Gem of Brightness.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Gem of Brightness"
+            }
+          },
+          {
+            "id": "61e8c6a1266ea331",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Aberrations/Otyugh Mutate.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Otyugh Mutate"
+            }
+          },
+          {
+            "id": "0bfd4f27528898f7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -330,10 +367,17 @@
   },
   "active": "d0d00412b973a6c7",
   "lastOpenFiles": [
-    "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
+    "Items/Not Given/Gem of Brightness.md",
     "Locations/Zorzula's Rest.md",
+    "Monsters/Constructs/Fiending Auger.md",
+    "Monsters/Constructs/Shield Guardian.md",
+    "Items/Not Given/Ring of Mind Shielding.md",
+    "Monsters/Aberrations/Otyugh Mutate.md",
     "Monsters/Monstrosities/Grick.md",
+    "Monsters/Undeads/Feral Ashenwight.md",
     "Monsters/Undeads/Psionic Ashenwight.md",
+    "Monsters/Aberrations/Otyugh.md",
+    "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
     "Items/Not Given/Bracers of Celerity.md",
     "Items/Not Given/Elemental Gem, Emerald.md",
     "NPCs/Friendly/Hjoldak Hallowhelm.md",
@@ -349,13 +393,6 @@
     "NPCs/Evil/Ssarnak.md",
     "Templates/Item.md",
     "Items/Not Given/Hat of Hyrum.md",
-    "Items/Not Given/Immovable Rod.md",
-    "Items/Not Given/Rock of Deter Tigers.md",
-    "Items/Given/Spider Staff.md",
-    "Items/Not Given/Staff of Defense.md",
-    "Items/Not Given/Gauntlets of the Underdog.md",
-    "Items/Not Given/Extravagant and Magnificent Ring of Ceremonial Distinction and Traditional Recognition.md",
-    "Items/Given/Boots of Levitation.md",
     "Images/Pasted image 20261217140947.png",
     "Items/Not Given",
     "Items/Given",
