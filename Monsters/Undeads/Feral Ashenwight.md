@@ -23,7 +23,7 @@ actions:
   - name: "Multiattack"
     desc: "The ashenwight makes two Necrotic Shard attacks."
   - name: "Necrotic Shard"
-    desc: "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 60 ft., one target. Hit: 7 (1d6 + 4) necrotic damage. If the target is a creature, it has disadvantage on the next attack roll it makes before the end of its next turn."
+    desc: "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 60 ft., one target. Hit: 7 (1d8 + 4) necrotic damage. If the target is a creature, it has disadvantage on the next attack roll it makes before the end of its next turn."
 ```
 
  

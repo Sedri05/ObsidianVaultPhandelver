@@ -6,3 +6,4 @@
 **Bonus:** 
 **Charges:**
 # Abilities
+When you are being flanked you gain advantage on melee attack rolls.

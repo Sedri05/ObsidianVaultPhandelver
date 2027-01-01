@@ -75,7 +75,14 @@ Standing at each of the anvils is what appears to be an ashen husk of a gray-ski
 ```
 * **Combat.** Three hostile feral ashenwights attack immediately.
 * **Bucket Conveyor.** Broken ore conveyor leading to Z18. **DC10 Investigation** finds broken mechanisms and dull power crystal (same as Z4: Arcana proficiency sees it recharges with a 1st-level+ spell slot; repair as Z4). Once repaired, buckets move continuously between forge and Z18. **DC15 Acrobatics** to climb/ride, or fall 20 ft taking 7 (2d6) bludgeoning damage. Stepladder available.
-* **Treasure.** **DC13 Investigation** finds 1 item (2 if succeeding by 3+): longsword with shimmering filigree (200gp), bronze breastplate studded with quartz (500gp), gold-tipped javelin of lightning, or delicate silver bracers of archery.
+### Enemies
+- 3 [[Feral Ashenwight]]
+### Treasure
+**DC13 Investigation** to find, per 2 higher find 1 additional item.
+- [[Javelin of Lightning]]
+- [[Ring of Detect Magic Item]]
+- A longsword decorated with shimmering filigree | 200gp
+- A bronze breastplate studded with quartz, worth | 500gp
 ## Z8: Kitchen
 ```
 Strips of unidentifiable dried meat and herbs dangle from the ceiling of this kitchen. A squat iron stove stands to the side, its insides glowing with still-smoldering coals. Burlap sacks filled with grain and vegetables are scattered about the floor.
@@ -83,13 +90,105 @@ A faint snuffling echoes from around the corner, and you see a hulking badger bu
 ```
 * **Layout.** Window in west wall views the mess hall.
 * **Bessie.** Giant badger wearing a Goblin name tag ("Bessie"). Unofficial goblin pet; friendly to all and loves belly rubs.
+### Enemies
+- 1 [[Giant Badger]]
 ## Z9: Pantry
 ```
 The stone of the outpost gives way to a floor of cool, packed earth. Barrels and crates crowd the space, and the smell of mildew is thick in the air. A small tunnel has been dug through the back of the pantry.
 ```
 * **Contents.** Mostly stale, half-eaten food.
-* **Treasure.** **DC15 Investigation** finds two potions of greater healing and one potion of psionic fortitude behind dusty sour wine bottles.
 * **Tunnel.** Dug by Bessie; alternate exit/entrance leading outside. Medium creatures crawl through without squeezing.
+### Treasure
+**DC15 Investigation** to find:
+- 2 potions of greater healing
+- 1 Potion of Psionic Fortitude (Advantage on charmed and or stunned)
+## Z10: Captain's Suite
+* **Door.** Ruxithid's personal quarters; locked (Ruxithid carries key). **DC15 Thieves' Tools** or **DC15 Athletics** to open.
+```
+These personal quarters contain a large, plush, four-poster bed covered in silk sheets. Stone shelves bearing books and ornamental ceramic jars line the walls alongside dust-covered banners embroidered with Dwarven runes. In one corner stands an elegant mahogany desk, on top of which is a map and several crumpled notes.
+```
+* **Desk & Clue.** Map is a copy of Ruxithid's war room map (missing location labels). Passive Perception 15+ hears faint murmuring from an onyx-black ceramic jar inlaid with blue gemstones on the bookcase.
+* **Murmuring Jar.** Canopic jar trapping neutral duergar captain Hjoldak Hollowhelm's soul. Speaks in a whisper, begs for freedom, and offers help. **DC13 Insight** reveals he is earnest but knows less than he claims. **DC15 Investigation** opens puzzle lock or **DC20 Athletics** smashes jar; Hjoldak manifests as a peaceful psionic ashenwight.
+* **Hjoldak's Help.** Knows outpost layout (including hidden rooms) and how to fix elevator, bucket conveyor, and mine carts. Notes Ruxithid's visits are increasingly rare and frantic, surmising he works deeper in the outpost.
+* **Secret Door.** **DC16 Perception** on north wall spots four Dwarvish runes left-to-right: "storm," "death," "light," and "wind." Tapping them in that exact order opens Z11 vault. Wrong order triggers a **DC15 Dexterity saving throw** trap dealing `dice: 3d8` damage based on the last rune tapped: Death (necrotic), Light (radiant), Storm (lightning), Wind (force).
+### Treasure
+**DC20 Investigation**, or Hjoldak shows it
+- [[Elemental Gem, Emerald]]
+### Enemies
+- [[Hjoldak Hallowhelm]] | [[Psionic Ashenwight]]
+## Z11: Vault
+```
+The stale air in this vault indicates it hasn't been opened in many years. Inside is a dust-covered assortment of coins, gemstones, and cloth.
+```
+### Treasure
+- 931gp
+- Large peridot | 500gp
+## Z12: Mining Tunnels Entrance
+```
+This small chamber of dirt and stone holds the entrances to three tunnels, leading northeast, east, and southeast, respectively. A shaft leads to the upper level.
+```
+* **Shaft.** Ascends 30 ft to bunks (Z4); accessible via elevator if repaired.
+## Z13: Mine Cart Maintenance Chamber
+```
+A rickety set of tracks runs the length of this chamber. Half a dozen rusty mine carts sit unused on these tracks, wheels bent and cobwebs blanketing the trolleys. The ground is littered with ancient refuse, and open crates filled with dust-covered tools line the cavern walls. Propped against these crates are three skeletons, their skulls shattered and caved in.
+```
+* **Skeletons.** Three duergar killed by illithids. **DC16 Arcana/Medicine** identifies crushed skulls as mind flayer brain extractions.
+* **Mine Carts.** Six rusty, squeaky self-propelled carts in disrepair. **DC10 Investigation** finds dull iridescent crystal propulsion cores (same as Z4/Z7: Arcana proficiency sees they recharge with a 1st-level+ spell slot). Pulling a track switch moves repaired carts onto the main circular track (Z18, Z15, Z14).
+### Treasure
+Duergar skeleton holds.
+- [[Bracers of Celerity]]
+## Z14: Crystal Cavern
+```
+The tunnel opens to a twenty-foot-high, cylindrical chamber. The cavern looks like the inside of a geode, the walls encrusted with crystals that spark and glow. A mine cart track spirals around the cavern before plunging deeper into the mountain.
+```
+* **Combat.** Three gricks hide among rocks/crystals. On first entry, **DC16 Perception** or be surprised when they attack.
+* **Crystals.** Spires have AC 15, 25 HP, immunity to poison/psychic damage. Damaging a spire triggers **DC16 Dexterity** saving throw or `dice: 2d4` force damage. At 0 HP, shatters into `dice: 1d6` salvageable shards (spellcasting focus, 15 gp each to spellcasters, or replace drained shards in Z4/Z7/Z13 machinery).
+* **Mine Carts.** Track enters from Z15 and spirals downward. Carts slow safely for loading without stopping completely.
+### Enemies
+- 3 [[Grick]]
+## Z15: Cliff Strip Mine
+```
+Three levels of wooden scaffolding line this thirty-foot-tall cliff of dark stone. On the bottommost scaffolding are six figures digging at the rock face. Along the length of the cliff runs an elevated set of rickety mine cart tracks.
+```
+* **Occupants.** Three feral ashenwights (fixated on rock wall; hostile only if attacked) and three psionic ashenwights on lowest scaffolding.
+* **Interaction.** Psionic ashenwights know Ruxithid passed through. **DC15 Persuasion** or 50 gp bribe reveals he went to sanctum crossing (Z19).
+* **Mine Carts.** Run along tracks atop the upper tier of scaffolding.
+### Enemies
+- 3 [[Feral Ashenwight]]
+- 3 [[Psionic Ashenwight]]
+## Z16: Cesspit
+```
+The acrid scent of sewage bombards your senses. The tunnel opens to reveal a cavern flooded with wastewater. Dripping stalactites partially obscure a lumbering mass of black chitin and translucent pale skin, lapping up the sewage hungrily.
+
+```
+* **Creature.** Otyugh mutate (warped by mind flayer energy). **DC15 Arcana** recognizes it as an otyugh (advantage if encountered otyugh beneath Barthen's well in Phandalin). **DC12 Stealth** avoids notice; attacks immediately if noticed.
+* **Treasure.** Passive Perception 14+ spots a luminous war pick inside its translucent gut; retrievable once slain.
+## Z17: Shrine to Ilsensine
+```
+This sparse cavern contains the statue of a heroic dwarf wearing ceremonial armor, but the monument is broken into large chunks. The statue's decapitated head is lying on the floor. Scrawled into the statue's base is a strange symbol. Smears of a strange, dark, dripping fluid mar the iconography.
+```
+* **Lore.** **DC17 Religion** identifies defaced shrine of Ilsensine (illithid deity) built atop a duergar statue, recently destroyed by goblins under Ilvaash's compulsion via Ruxithid.
+* **Evil Energy.** First touch/examination triggers **DC20 Charisma** saving throw. On failure: piercing headache, alien tendrils flash when blinking, vulnerability to psychic damage until removed by curse-lifting magic (e.g., greater restoration, remove curse).
+* **Treasure.** **DC15 Investigation** finds a ring of mind shielding in the rubble.
+## Z18: Storage Chamber
+```
+Stacks of crates fill this chamber. Some are half-covered by dusty tarps that barely hide the ore within, while others are nailed shut. The creak of metal echoes from a conveyor of buckets that runs from the floor of the cavern to a hole near the ceiling. A set of mine cart tracks pass through the northwest end of the cavern.
+A massive, conical iron drill, its insides roaring alight with blazing red fire, charges toward you with a piercing screech.
+```
+* **Combat.** Fiendish auger attacks intruders on sight.
+* **Treasure.** Open crates hold 30 lb unrefined iron ore (Phandalin smith refines into seven ingots worth 25 gp each). Three sealed crates (**DC12 Athletics** each to pry open) hold: translucent light-blue crystal shard (gem of brightness), four blue quartz chunks (30 gp each), and fist-sized amethyst (250 gp).
+* **Bucket Conveyor.** Connects to Z7 forge if repaired. **DC15 Acrobatics** to ride, or fall 10 ft taking 3 (1d6) bludgeoning damage.
+* **Mine Carts.** Automatically slow without stopping completely for safe loading.
+## Z19: Sanctum Crossing
+```
+The thick heat of the churning lava below washes over the stone bridge. At the far end is an obsidian pyramid. Its faces bear relief carvings of ancient dwarves feasting, celebrating, and tending to their injured. Its vertices are carved with intricate geometric patterns inlaid with silver. A recessed double door stands before the pyramid. The door's faces are adorned with runes and circular channels glowing faintly with green energy.
+```
+* **Environment.** Bridge and ledge are 20 ft above lava.
+* **Sanctum Door.** Sealed by psionic magical lock. **DC15 Arcana** identifies lock's nature (advantage if reading Dwarvish). Lock: Small object, AC 12, 30 HP, immune to all damage except psychic. Glows brighter as damaged; at 0 HP, slides open for 10 minutes before resealing. Alternatives: **DC12 Intimidation/Persuasion** (or bribe/charm) to get a goblin psi brawler/commander to damage it, or **DC18 Thieves' Tools**.
+* **Elevator.** Opens easily from inside. 15-ft-diameter circular stone platform descends 30 ft to sanctum interior (30-second travel, 1-minute continuous stops at each end).
+
+
+
 
 
 

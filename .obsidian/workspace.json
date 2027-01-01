@@ -13,6 +13,57 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Locations/Zorzula's Rest.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Zorzula's Rest"
+            }
+          },
+          {
+            "id": "ef4b2e74a325dfc6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Monstrosities/Grick.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Grick"
+            }
+          },
+          {
+            "id": "3594cefe85d9d07d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Undeads/Psionic Ashenwight.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Psionic Ashenwight"
+            }
+          },
+          {
+            "id": "da2ea42657e9aa94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "Monsters/Undeads/Feral Ashenwight.md",
                 "mode": "source",
                 "source": false,
@@ -109,7 +160,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ashenw",
+                "query": "verm",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -282,32 +333,32 @@
   },
   "active": "d0d00412b973a6c7",
   "lastOpenFiles": [
+    "Monsters/Monstrosities/Grick.md",
     "Locations/Zorzula's Rest.md",
-    "Monsters/Undeads/Feral Ashenwight.md",
-    "Monsters/Humanoids/Goblins/Goblin.md",
-    "Monsters/Aberrations/Goblin Psi Brawler.md",
-    "Monsters/Aberrations/Goblin Psi Commander.md",
-    "Locations/Wave Echo Cave.md",
-    "Chapters/Chapter 5 Five.md",
+    "Monsters/Undeads/Psionic Ashenwight.md",
+    "Items/Not Given/Bracers of Celerity.md",
+    "Items/Not Given/Elemental Gem, Emerald.md",
+    "NPCs/Friendly/Hjoldak Hallowhelm.md",
+    "Monsters/Beasts/Giant Badger.md",
+    "Items/Not Given/Antimagic Bell.md",
+    "Items/Not Given/Hat of Vermin.md",
+    "Items/Not Given/Ring of Envy.md",
+    "Social Encounters/The Unbreakable Dimensional Door.md",
+    "Items/Given/Iron Guard Greatsword.md",
+    "Locations/Phandalin/Lionshield Coster.md",
     "NPCs/Evil/Ruxithid the Chosen.md",
-    "Locations/Wyvern Tor.md",
-    "Monsters/Constructs/Shield Guardian.md",
-    "NPCs/Neutral/Fog Eye.md",
-    "Templates/Battlefield Action Cleave.md",
-    "Templates/Battlefield Action Cone.md",
-    "Templates/Battlefield Action Ray.md",
-    "Templates/Battlefield Action Summon.md",
-    "Templates/Battlefield Actions Main.md",
-    "Conditions/Numbed.md",
-    "Conditions/Dazed.md",
-    "Conditions/Stunned.md",
-    "Templates/Battlefield Action Erruption.md",
-    "Templates/Battlefield Action Heal.md",
-    "Items/Not Given/Giant Throwing Hammer.md",
-    "Monsters/Beasts/Giant Octopus.md",
-    "Players/Zark.md",
-    "Items/Not Given/Spider Staff.md",
-    "NPCs/Evil/Nezzar The Spider.md",
+    "Monsters/Undeads/Flameskull.md",
+    "NPCs/Evil/Ssarnak.md",
+    "Templates/Item.md",
+    "Items/Not Given/Hat of Hyrum.md",
+    "Items/Not Given/Immovable Rod.md",
+    "Items/Not Given/Rock of Deter Tigers.md",
+    "Items/Given/Spider Staff.md",
+    "Items/Not Given/Staff of Defense.md",
+    "Items/Not Given/Gauntlets of the Underdog.md",
+    "Items/Not Given/Extravagant and Magnificent Ring of Ceremonial Distinction and Traditional Recognition.md",
+    "Items/Given/Boots of Levitation.md",
+    "Items/Not Given/Ring of Detect Magic Item.md",
     "Images/Pasted image 20261217140947.png",
     "Items/Not Given",
     "Items/Given",
