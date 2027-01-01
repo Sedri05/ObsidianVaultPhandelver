@@ -11,10 +11,17 @@
             "id": "8a3fbe0c29f6868c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Ancient Giant Constrictor Snake"
             }
           }
         ]
@@ -113,6 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
+            "file": "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -131,6 +139,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
+            "file": "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -144,6 +153,7 @@
         "state": {
           "type": "outline",
           "state": {
+            "file": "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
