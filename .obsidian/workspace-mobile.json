@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
+                "file": "Monsters/Dragons/Venomfang.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ancient Giant Constrictor Snake"
+              "title": "Venomfang"
             }
           }
         ]
@@ -120,7 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
+            "file": "Monsters/Dragons/Venomfang.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -189,8 +189,8 @@
   },
   "active": "8a3fbe0c29f6868c",
   "lastOpenFiles": [
-    "Locations/Zorzula's Rest.md",
     "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
+    "Locations/Zorzula's Rest.md",
     "NPCs/Friendly/Hjoldak Hallowhelm.md",
     "Monsters/Undeads/Psionic Ashenwight.md",
     "Monsters/Beasts/Giant Badger.md",
