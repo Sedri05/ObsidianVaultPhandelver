@@ -3,5 +3,6 @@
     "bolder",
     "colors"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "autoFullScreen": true
 }
