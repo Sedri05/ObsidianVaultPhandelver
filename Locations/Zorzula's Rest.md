@@ -198,10 +198,40 @@ The thick heat of the churning lava below washes over the stone bridge. At the f
 * **Sanctum Door.** Sealed by psionic magical lock. **DC15 Arcana** identifies lock's nature (advantage if reading Dwarvish). Lock: Small object, AC 12, 30 HP, immune to all damage except psychic. Glows brighter as damaged; at 0 HP, slides open for 10 minutes before resealing. Alternatives: **DC12 Intimidation/Persuasion** (or bribe/charm) to get a goblin psi brawler/commander to damage it, or **DC18 Thieves' Tools**.
 * **Elevator.** Opens easily from inside. 15-ft-diameter circular stone platform descends 30 ft to sanctum interior (30-second travel, 1-minute continuous stops at each end).
 
+## Entering the Sanctum
+```
+The doors of the lift open to reveal a massive sanctum built of obsidian stone. Two waterfalls of lava cascade down either side of the sanctum's entrance, casting eerie light on the vaulted ceiling. At the opposite end of the sanctum looms a towering statue of a dwarven woman. Cracks race along her arms, and half her face is smashed, but the faint image of a kindly smile remains.
+```
+* **Environment.** Polished obsidian stone, 20-ft vaulted ceilings (map 5.6). Ruxithid the Chosen stands on the mezzanine behind the statue.
+```
+This goblinoid figure is taller and broader than the other goblins you've encountered, and a gnarled crystal has split his skull open to reveal his brain. He turns, eyes and veins glowing an otherworldly green, and beckons to you.
+```
+* **Interaction.** Cordial at first, speaking in a calm, sing-song voice. Unaware his "mighty gods" are mind flayers, he claims to be a divine harbinger collecting shards to transform the Material Plane. **DC16 Insight** notices his eyes roll back as he speaks—he is having a mental conversation and the words aren't entirely his own.
+## Sanctum Showdown
+* **Trigger.** Ruxithid turns hostile if the party refuses to join him or threatens violence.
+```
+Green light pulses from Ruxithid's chest and races to the massive dwarven statue. Like a parasite, the light burrows into the statue's shattered face, seeping through its cracks. The statue lurches forward, still smiling, while Ruxithid commands it to kill you.
+```
+* **Enemies.** Ruxithid and a shield guardian (stores a *phantasmal killer* spell from its duergar creator). Optional scaling: add 2 goblin psi brawlers arriving from Zorzula's Rest in 3 rounds.
+* **Tactics.** Ruxithid hovers with psionic flight, darting in to attack while the guardian (and goblins) absorb damage. He fights to the death; at 0 HP, the guardian becomes inanimate and any goblins surrender.
+### Enemies
+- [[Ruxithid the Chosen]]
+- [[Shield Guardian]]
+## A Disturbing Truth Revealed
+If Ruxithid is slain, read the following:
+```
+Ruxithid falls to the ground, and his crystalline brain splits asunder. The sanctum fills with a cacophony, like thousands of voices crying at once. Three voices emerge, speaking in discordant unison.
+```
+The voices hiss:
+```
+"So you have succeeded. Good. The four shards shall arrive here soon. Now three remain to be found. You know your task, little one. Collect the shards from Talhundereth, the Crypt of the Talhund, and Gibbet Crossing, and bring them to us. You shall be reborn greater than you can imagine, and Phandalin shall become ours."
+```
+* **Crystal Message.** Mind flayer fanatics charged the crystal for telepathy and stored their last command (find the 3 remaining obelisk shards in Talhundereth, Crypt of the Talhund, and Gibbet Crossing). Afterward, the crystal goes dark and mundane. **DC13 Religion** identifies the tone and method as alien/non-divine—powerful entities posing as gods.
+* **Key.** Ruxithid carries the key to his quarters (Z10).
+* **Hostage Room.** West wing; holds 3 sickly, barely conscious commoners deemed unfit as mind flayer food/offerings: Dareth Grint (human farmer, Harbin Wester's second cousin), Paulina Previne (human stable hand from Stonehill Inn), and Tumblewick Rollins (gnome apothecary). They recall:
+* **Stone Pillar.** Goblins were fixated on reassembling a stone pillar.
+* **Victims Elsewhere.** Other prisoners were taken away for a "special purpose."
+* **War Room.** Ruxithid used the east wing as a war room.
+* **War Room.** East wing; central table holds a crude regional map with arrows and labels for "Gibbet Crossing," "Crypt of the Talhund," and "Talhundereth" (Goblins' Map handout, chapter 6). **DC15 Investigation** finds a rough sketch of a broken dark stone (Netherese) obelisk with 4 chunks crossed out (Phandalin shards) and 3 circled (remaining shards located via Far Realm power).
+* **The Sawplee Goblins.** Not loyal to Ruxithid (he ruled through fear). Without him, they are peaceful, curious, and mischievous. Phandalin dislikes them, but the party can easily broker peace.
 
-
-
-
-
-[[Ruxithid the Chosen]]
-[[Shield Guardian]]

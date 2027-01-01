@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Locations/Zorzula's Rest.md",
+                "file": "NPCs/Evil/Ruxithid the Chosen.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Zorzula's Rest"
+              "title": "Ruxithid the Chosen"
             }
           },
           {
@@ -367,10 +367,10 @@
   },
   "active": "d0d00412b973a6c7",
   "lastOpenFiles": [
-    "Items/Not Given/Gem of Brightness.md",
     "Locations/Zorzula's Rest.md",
-    "Monsters/Constructs/Fiending Auger.md",
     "Monsters/Constructs/Shield Guardian.md",
+    "Items/Not Given/Gem of Brightness.md",
+    "Monsters/Constructs/Fiending Auger.md",
     "Items/Not Given/Ring of Mind Shielding.md",
     "Monsters/Aberrations/Otyugh Mutate.md",
     "Monsters/Monstrosities/Grick.md",
