@@ -48,5 +48,11 @@ reactions:
   - name: Shield
     desc: When a creature makes an attack against the wearer of the guardian's amulet, the guardian grants a \+2 bonus to the wearer's AC if the guardian is within 5 feet of the wearer.
     attack_bonus: 0
+mythic_description: "At the end of the Shield Guardians turn it can initiate a battlefield action. A battlefield action takes one or more turns to resolve. But usually resolves at the start of this creature's next turn."
+mythic_actions:
+  - name: "Eruption"  
+    desc: "The Shield Guardian stomps the ground, causing the earth to tremble beneath it. At the beginning of its next turn, the ground erupts in a 15-foot-radius, 20-foot-high cylinder centered on that point. Each creature in that area must make a DC15 Dexterity saving throw, taking 1 (3d10) bludgeoning damage on a failed save, or half as much damage on a successful one."
+  - name: "Charge"
+    desc: "The Shield guardian changes his stance, preparing to sprint forward towards the last creature that attacked it. Until the beginning of its next turn, whenever a creature deals damage to it, the Shield Guardian turns to face that creature. At the beginning of its next turn, it sprints forward 30ft. pinning the first creature in its way pushing it to the ends of the Shield Guardians charge. The creature must make a DC15 Strength saving throw, taking 1 (3d10) bludgeoning damage and becoming prone on a failed save, or half as much damage on a successful one."
 
 ```

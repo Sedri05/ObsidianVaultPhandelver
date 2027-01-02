@@ -162,23 +162,34 @@ The acrid scent of sewage bombards your senses. The tunnel opens to reveal a cav
 
 ```
 * **Creature.** Otyugh mutate (warped by mind flayer energy). **DC15 Arcana** recognizes it as an otyugh (advantage if encountered otyugh beneath Barthen's well in Phandalin). **DC12 Stealth** avoids notice; attacks immediately if noticed.
-* **Treasure.** Passive Perception 14+ spots a luminous war pick inside its translucent gut; retrievable once slain.
+### Treasure
+- [[Gauntlets of the Underdog]]
+### Enemies
+ - [[Otyugh Mutate]]
 ## Z17: Shrine to Ilsensine
 ```
 This sparse cavern contains the statue of a heroic dwarf wearing ceremonial armor, but the monument is broken into large chunks. The statue's decapitated head is lying on the floor. Scrawled into the statue's base is a strange symbol. Smears of a strange, dark, dripping fluid mar the iconography.
 ```
 * **Lore.** **DC17 Religion** identifies defaced shrine of Ilsensine (illithid deity) built atop a duergar statue, recently destroyed by goblins under Ilvaash's compulsion via Ruxithid.
-* **Evil Energy.** First touch/examination triggers **DC20 Charisma** saving throw. On failure: piercing headache, alien tendrils flash when blinking, vulnerability to psychic damage until removed by curse-lifting magic (e.g., greater restoration, remove curse).
-* **Treasure.** **DC15 Investigation** finds a ring of mind shielding in the rubble.
+* **Evil Energy.** First touch/examination triggers **DC20 Charisma** saving throw. On a failed save, the character is plagued by a piercing headache, and whenever the character closes or opens their eyes, they briefly see a flash of shadowy, alien tendrils creeping at the edge of their vision. Additionally, the character has vulnerability to psychic damage until removed by curse-lifting magic (e.g., greater restoration, remove curse).
+### Treasure
+- [[Ring of Mind Shielding]]
 ## Z18: Storage Chamber
 ```
 Stacks of crates fill this chamber. Some are half-covered by dusty tarps that barely hide the ore within, while others are nailed shut. The creak of metal echoes from a conveyor of buckets that runs from the floor of the cavern to a hole near the ceiling. A set of mine cart tracks pass through the northwest end of the cavern.
 A massive, conical iron drill, its insides roaring alight with blazing red fire, charges toward you with a piercing screech.
 ```
 * **Combat.** Fiendish auger attacks intruders on sight.
-* **Treasure.** Open crates hold 30 lb unrefined iron ore (Phandalin smith refines into seven ingots worth 25 gp each). Three sealed crates (**DC12 Athletics** each to pry open) hold: translucent light-blue crystal shard (gem of brightness), four blue quartz chunks (30 gp each), and fist-sized amethyst (250 gp).
 * **Bucket Conveyor.** Connects to Z7 forge if repaired. **DC15 Acrobatics** to ride, or fall 10 ft taking 3 (1d6) bludgeoning damage.
 * **Mine Carts.** Automatically slow without stopping completely for safe loading.
+### Treasure
+- 30lbs of unrefined iron in crates. (can be refined into 7 ingots worth 25gp each)
+3 Crates requiring **DC12 Athletics** to open each.
+- [[Gem of Brightness]]
+- 4 Blue quartz chunks | 30gp, 1lbs each
+- Fist-sized amethyst | 250gp.
+### Enemies
+- [[Fiending Auger]]
 ## Z19: Sanctum Crossing
 ```
 The thick heat of the churning lava below washes over the stone bridge. At the far end is an obsidian pyramid. Its faces bear relief carvings of ancient dwarves feasting, celebrating, and tending to their injured. Its vertices are carved with intricate geometric patterns inlaid with silver. A recessed double door stands before the pyramid. The door's faces are adorned with runes and circular channels glowing faintly with green energy.
@@ -187,10 +198,40 @@ The thick heat of the churning lava below washes over the stone bridge. At the f
 * **Sanctum Door.** Sealed by psionic magical lock. **DC15 Arcana** identifies lock's nature (advantage if reading Dwarvish). Lock: Small object, AC 12, 30 HP, immune to all damage except psychic. Glows brighter as damaged; at 0 HP, slides open for 10 minutes before resealing. Alternatives: **DC12 Intimidation/Persuasion** (or bribe/charm) to get a goblin psi brawler/commander to damage it, or **DC18 Thieves' Tools**.
 * **Elevator.** Opens easily from inside. 15-ft-diameter circular stone platform descends 30 ft to sanctum interior (30-second travel, 1-minute continuous stops at each end).
 
+## Entering the Sanctum
+```
+The doors of the lift open to reveal a massive sanctum built of obsidian stone. Two waterfalls of lava cascade down either side of the sanctum's entrance, casting eerie light on the vaulted ceiling. At the opposite end of the sanctum looms a towering statue of a dwarven woman. Cracks race along her arms, and half her face is smashed, but the faint image of a kindly smile remains.
+```
+* **Environment.** Polished obsidian stone, 20-ft vaulted ceilings (map 5.6). Ruxithid the Chosen stands on the mezzanine behind the statue.
+```
+This goblinoid figure is taller and broader than the other goblins you've encountered, and a gnarled crystal has split his skull open to reveal his brain. He turns, eyes and veins glowing an otherworldly green, and beckons to you.
+```
+* **Interaction.** Cordial at first, speaking in a calm, sing-song voice. Unaware his "mighty gods" are mind flayers, he claims to be a divine harbinger collecting shards to transform the Material Plane. **DC16 Insight** notices his eyes roll back as he speaks—he is having a mental conversation and the words aren't entirely his own.
+## Sanctum Showdown
+* **Trigger.** Ruxithid turns hostile if the party refuses to join him or threatens violence.
+```
+Green light pulses from Ruxithid's chest and races to the massive dwarven statue. Like a parasite, the light burrows into the statue's shattered face, seeping through its cracks. The statue lurches forward, still smiling, while Ruxithid commands it to kill you.
+```
+* **Enemies.** Ruxithid and a shield guardian (stores a *phantasmal killer* spell from its duergar creator). Optional scaling: add 2 goblin psi brawlers arriving from Zorzula's Rest in 3 rounds.
+* **Tactics.** Ruxithid hovers with psionic flight, darting in to attack while the guardian (and goblins) absorb damage. He fights to the death; at 0 HP, the guardian becomes inanimate and any goblins surrender.
+### Enemies
+- [[Ruxithid the Chosen]]
+- [[Shield Guardian]]
+## A Disturbing Truth Revealed
+If Ruxithid is slain, read the following:
+```
+Ruxithid falls to the ground, and his crystalline brain splits asunder. The sanctum fills with a cacophony, like thousands of voices crying at once. Three voices emerge, speaking in discordant unison.
+```
+The voices hiss:
+```
+"So you have succeeded. Good. The four shards shall arrive here soon. Now three remain to be found. You know your task, little one. Collect the shards from Talhundereth, the Crypt of the Talhund, and Gibbet Crossing, and bring them to us. You shall be reborn greater than you can imagine, and Phandalin shall become ours."
+```
+* **Crystal Message.** Mind flayer fanatics charged the crystal for telepathy and stored their last command (find the 3 remaining obelisk shards in Talhundereth, Crypt of the Talhund, and Gibbet Crossing). Afterward, the crystal goes dark and mundane. **DC13 Religion** identifies the tone and method as alien/non-divine—powerful entities posing as gods.
+* **Key.** Ruxithid carries the key to his quarters (Z10).
+* **Hostage Room.** West wing; holds 3 sickly, barely conscious commoners deemed unfit as mind flayer food/offerings: Dareth Grint (human farmer, Harbin Wester's second cousin), Paulina Previne (human stable hand from Stonehill Inn), and Tumblewick Rollins (gnome apothecary). They recall:
+* **Stone Pillar.** Goblins were fixated on reassembling a stone pillar.
+* **Victims Elsewhere.** Other prisoners were taken away for a "special purpose."
+* **War Room.** Ruxithid used the east wing as a war room.
+* **War Room.** East wing; central table holds a crude regional map with arrows and labels for "Gibbet Crossing," "Crypt of the Talhund," and "Talhundereth" (Goblins' Map handout, chapter 6). **DC15 Investigation** finds a rough sketch of a broken dark stone (Netherese) obelisk with 4 chunks crossed out (Phandalin shards) and 3 circled (remaining shards located via Far Realm power).
+* **The Sawplee Goblins.** Not loyal to Ruxithid (he ruled through fear). Without him, they are peaceful, curious, and mischievous. Phandalin dislikes them, but the party can easily broker peace.
 
-
-
-
-
-[[Ruxithid the Chosen]]
-[[Shield Guardian]]
