@@ -37,8 +37,8 @@ I understand that they're angry, but do they expect me to take care of everythin
 Harbin describes the crime scenes once the characters accept his quest.
 -  [ ] **Barthen's Well**, behind Barthen's Provisions, where the goblins smashed the well winch before fleeing underground.
 -  [ ] **The Miner's Exchange**, where the goblins stole one of the building's cornerstones, causing the building to tilt.
--  [ **The Shrine of Luck**, which the goblins destroyed and desecrated, trapping people inside.
-- **The Sleeping Giant**, where goblins ransacked the bar.
+-  [ ] **The Shrine of Luck**, which the goblins destroyed and desecrated, trapping people inside.
+-  [ **The Sleeping Giant**, where goblins ransacked the bar.
 
 The crime scenes are further detailed in the "[Stolen Shards](https://5e.tools/adventure.html#pabtso,5,stolen%20shards,0)" section. The characters can investigate each of these scenes in any order.
 ## Mischief in Progress
