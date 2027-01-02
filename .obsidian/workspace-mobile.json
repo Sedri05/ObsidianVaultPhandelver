@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Monsters/Dragons/Venomfang.md",
+                "file": "Monsters/Constructs/Shield Guardian.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Venomfang"
+              "title": "Shield Guardian"
             }
           }
         ]
@@ -188,8 +188,13 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "9ab3f56c3b0f6cfe",
+  "active": "8a3fbe0c29f6868c",
   "lastOpenFiles": [
+    "Monsters/Constructs/Fiending Auger.md",
+    "Monsters/Aberrations/Otyugh Mutate.md",
+    "Items/Not Given/Ring of Mind Shielding.md",
+    "Items/Not Given/Gem of Brightness.md",
+    "Monsters/Dragons/Venomfang.md",
     "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
     "Locations/Zorzula's Rest.md",
     "NPCs/Friendly/Hjoldak Hallowhelm.md",
