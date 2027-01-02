@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Conditions/Dazed.md",
+                "file": "Chapters/Chapter 5 Five.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Dazed"
+              "title": "Chapter 5 Five"
             }
           }
         ]
@@ -120,7 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Conditions/Dazed.md",
+            "file": "Chapters/Chapter 5 Five.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -190,6 +190,8 @@
   },
   "active": "8a3fbe0c29f6868c",
   "lastOpenFiles": [
+    "Locations/Zorzula's Rest.md",
+    "Conditions/Dazed.md",
     "NPCs/Evil/Ruxithid the Chosen.md",
     "Monsters/Constructs/Shield Guardian.md",
     "Monsters/Constructs/Fiending Auger.md",
@@ -198,7 +200,6 @@
     "Items/Not Given/Gem of Brightness.md",
     "Monsters/Dragons/Venomfang.md",
     "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
-    "Locations/Zorzula's Rest.md",
     "NPCs/Friendly/Hjoldak Hallowhelm.md",
     "Monsters/Undeads/Psionic Ashenwight.md",
     "Monsters/Beasts/Giant Badger.md",
