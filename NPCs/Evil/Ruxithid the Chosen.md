@@ -35,6 +35,7 @@ actions:
     
   - name: "Psi-Charged Scimitar"
     desc: "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage plus 7 (2d6) psychic damage."
+  - name: "Psi"
   - name: "Swap"
     desc: "Ruxithid can swap places with a creature she controls."
 bonus_actions:
