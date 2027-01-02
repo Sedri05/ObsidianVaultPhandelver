@@ -57,7 +57,7 @@ mythic_actions:
     desc: "Ruxithid closes his eyes, purple strands shoot outs from his brain to any creatures he chooses within 20ft. giving them a headache and establishing a mental link. The mental link can be broken by attacking it. It has 20AC and 1HP. If at the beginning of Ruxithid's next turn your mental link has not been broken, take 1 (2d8) damage, Ruxithid regains Hit Points equal to the damage dealt. This repeats at the start of Ruxithid's every turn until the mental link has been broken."
 
 
-legendary_description: "Ruxithid can take 2 legendary action, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn."
+legendary_description: "Ruxithid can take 2 legendary action, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. Ruxithid regains spent legendary actions at the start of its turn."
 legendary_actions:
   - name: Psychic Command (1 Action).
     desc: "Ruxithid commands one allied creature he can see within 60 feet of himself to strike. The creature can immediately use its reaction to make one melee weapon attack against a target within its reach."
