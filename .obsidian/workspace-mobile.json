@@ -177,6 +177,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -187,7 +188,7 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "8a3fbe0c29f6868c",
+  "active": "9ab3f56c3b0f6cfe",
   "lastOpenFiles": [
     "Monsters/Beasts/Ancient Giant Constrictor Snake.md",
     "Locations/Zorzula's Rest.md",
