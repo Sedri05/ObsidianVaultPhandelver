@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Monsters/Constructs/Shield Guardian.md",
+                "file": "NPCs/Evil/Ruxithid the Chosen.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Shield Guardian"
+              "title": "Ruxithid the Chosen"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "8a3fbe0c29f6868c",
   "lastOpenFiles": [
+    "Monsters/Constructs/Shield Guardian.md",
     "Monsters/Constructs/Fiending Auger.md",
     "Monsters/Aberrations/Otyugh Mutate.md",
     "Items/Not Given/Ring of Mind Shielding.md",
