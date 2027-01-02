@@ -35,7 +35,7 @@ I understand that they're angry, but do they expect me to take care of everythin
 ```
 # Crimes and Chaos
 Harbin describes the crime scenes once the characters accept his quest.
-- **Barthen's Well**, behind Barthen's Provisions, where the goblins smashed the well winch before fleeing underground.
+-  **Barthen's Well**, behind Barthen's Provisions, where the goblins smashed the well winch before fleeing underground.
 - **The Miner's Exchange**, where the goblins stole one of the building's cornerstones, causing the building to tilt.
 - **The Shrine of Luck**, which the goblins destroyed and desecrated, trapping people inside.
 - **The Sleeping Giant**, where goblins ransacked the bar.
