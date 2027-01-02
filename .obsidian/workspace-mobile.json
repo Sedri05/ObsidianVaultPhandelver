@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NPCs/Evil/Ruxithid the Chosen.md",
+                "file": "Conditions/Dazed.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ruxithid the Chosen"
+              "title": "Dazed"
             }
           }
         ]
@@ -120,7 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "NPCs/Evil/Ruxithid the Chosen.md",
+            "file": "Conditions/Dazed.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -190,6 +190,7 @@
   },
   "active": "8a3fbe0c29f6868c",
   "lastOpenFiles": [
+    "NPCs/Evil/Ruxithid the Chosen.md",
     "Monsters/Constructs/Shield Guardian.md",
     "Monsters/Constructs/Fiending Auger.md",
     "Monsters/Aberrations/Otyugh Mutate.md",
